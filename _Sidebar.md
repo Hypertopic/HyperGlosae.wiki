@@ -1,4 +1,5 @@
-# USAGE – Modéliser une organisation et ses métiers à partir d'un entretien
+# Usages
+## Modéliser une organisation et ses métiers à partir d'un entretien
 1. Consulter un exemple de journal de bord
 2. Se créer un compte
 3. Rédiger son premier compte-rendu et inviter son binôme à l'éditer
