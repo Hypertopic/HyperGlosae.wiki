@@ -1,6 +1,6 @@
 # Parcours d'utilisateurs
 ## À partir d'un entretien, modéliser une organisation et ses métiers 
-1. Consulter un exemple de journal de bord
+1. [Consulter un exemple de journal de bord](https://hyperglosae.utt.fr/f413206cef01d9b99ebb3b6de2007ca7)
 2. Se créer un compte
 3. Rédiger son premier compte-rendu et inviter son binôme à l'éditer
 4. Créer un compte-rendu ancré dans un autre
