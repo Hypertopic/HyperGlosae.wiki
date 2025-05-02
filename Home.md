@@ -14,6 +14,6 @@ Chaque lecture d'un document ouvre potentiellement une nouvelle interprétation.
 ### Éditer les métadonnées d'une glose
 ### Éditer le contenu d'une glose
 
-# Parcours des utilisateurs
+# Parcours d'utilisateurs
 
-## Modéliser une organisation et ses métiers à partir d'un entretien (IF14, UTT)
+## modélisant une organisation et ses métiers à partir d'un entretien (IF14, UTT)
