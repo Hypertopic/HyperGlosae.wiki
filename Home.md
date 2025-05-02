@@ -16,4 +16,5 @@ Chaque lecture d'un document ouvre potentiellement une nouvelle interprétation.
 
 # Parcours d'utilisateurs
 
-## Utilisateurs modélisant une organisation et ses métiers à partir d'un entretien (IF14, UTT)
+## Étudiants modélisant une organisation et ses métiers à partir d'un entretien
+## Étudiants traduisant une même œuvre dans différentes langues
