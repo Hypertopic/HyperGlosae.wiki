@@ -1,4 +1,4 @@
-# Usages
+# USAGES
 ## Modéliser une organisation et ses métiers à partir d'un entretien
 1. Consulter un exemple de journal de bord
 2. Se créer un compte
