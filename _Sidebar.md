@@ -5,4 +5,4 @@
 3. [Rédiger un compte-rendu ancré dans un autre](https://github.com/Hypertopic/HyperGlosae/wiki/Rédiger-un-compte-rendu-ancré-dans-un-autre)  (Automne 2025)
 4. [Déposer votre transcription de l'entretien et numéroter ses passages](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-votre-transcription-de-l'entretien-et-numéroter-ses-passages) (Automne 2024)
 5. [Étiqueter l'entretien](https://github.com/Hypertopic/HyperGlosae/wiki/Étiqueter-l'entretien) (Automne 2024)
-6. Déposer un diagramme (vidéo à créer)
+6. Déposer un diagramme (bientôt...)
