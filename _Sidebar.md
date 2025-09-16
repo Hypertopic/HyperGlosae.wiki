@@ -1,3 +1,5 @@
+[Hyperglosae : Qu'est-ce que c'est ? À quoi ça sert ?](https://github.com/Hypertopic/HyperGlosae/wiki)
+
 # Parcours d'utilisateurs
 ## À partir d'un entretien, modéliser une organisation et ses métiers 
 1. [Créer son compte et se connecter](https://github.com/Hypertopic/HyperGlosae/wiki/Créer-son-compte-et-se-connecter) (Automne 2025)
