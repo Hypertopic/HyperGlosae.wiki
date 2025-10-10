@@ -1,6 +1,12 @@
 [**HyperGlosae** : Qu'est-ce que c'est ? À quoi ça sert ?](https://github.com/Hypertopic/HyperGlosae/wiki)
 
 # Parcours d'utilisateurs
+
+## À partir d'un classique, traduire, comparer les traductions et interpréter 
+1. Traduire à plusieurs un texte, passage par passage,
+2. Créer un document composite avec les différentes traductions en colonnes, pour mieux les comparer,
+3. Laisser une trace de ses étonnements vis-à-vis de ce texte, sous forme de commentaires.
+
 ## À partir d'un entretien, modéliser une organisation et ses métiers 
 1. [Créer son compte et se connecter](https://github.com/Hypertopic/HyperGlosae/wiki/Créer-son-compte-et-se-connecter) (Automne 2025)
 1. [Rédiger son premier compte-rendu et inviter son binôme à l'éditer](https://github.com/Hypertopic/HyperGlosae/wiki/Rédiger-son-premier-compte-rendu-et-inviter-son-binôme-à-l'éditer)  (Automne 2025)
