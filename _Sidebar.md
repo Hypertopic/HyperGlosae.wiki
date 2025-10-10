@@ -2,7 +2,7 @@
 
 # Parcours d'utilisateurs
 
-## À partir d'un texte de référence, traduire, comparer les traductions et interpréter 
+## Interpréter un texte de référence à partir de ses différentes traductions 
 1. Traduire à plusieurs un texte, passage par passage,
 2. Créer un document composite avec les différentes traductions en colonnes, pour mieux les comparer,
 3. Laisser  sous forme de commentaires une trace de ses étonnements vis-à-vis de ce texte.
