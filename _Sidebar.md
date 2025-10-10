@@ -2,10 +2,10 @@
 
 # Parcours d'utilisateurs
 
-## À partir d'un classique, traduire, comparer les traductions et interpréter 
+## À partir d'un texte de référence, traduire, comparer les traductions et interpréter 
 1. Traduire à plusieurs un texte, passage par passage,
 2. Créer un document composite avec les différentes traductions en colonnes, pour mieux les comparer,
-3. Laisser une trace de ses étonnements vis-à-vis de ce texte, sous forme de commentaires.
+3. Laisser  sous forme de commentaires une trace de ses étonnements vis-à-vis de ce texte.
 
 ## À partir d'un entretien, modéliser une organisation et ses métiers 
 1. [Créer son compte et se connecter](https://github.com/Hypertopic/HyperGlosae/wiki/Créer-son-compte-et-se-connecter) (Automne 2025)
