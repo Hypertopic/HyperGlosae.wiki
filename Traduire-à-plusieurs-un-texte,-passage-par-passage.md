@@ -1,4 +1,4 @@
-### Créer une glose de type `adaptation` et éditez ses métadonnées
+### Créer une glose de type `adaptation` et éditer ses métadonnées
 
 https://github.com/user-attachments/assets/6c758fe0-e6af-47ee-afba-48e852f21d6f
 
