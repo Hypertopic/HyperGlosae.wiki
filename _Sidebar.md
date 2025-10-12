@@ -3,7 +3,7 @@
 # Parcours d'utilisateurs
 
 ## Interpréter un texte de référence à partir de ses différentes traductions
-1. Traduire à plusieurs un texte, passage par passage ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Traduire-à-plusieurs-un-texte,-passage-par-passage))
+1. Traduire à plusieurs un texte, passage par passage ([vidéos](https://github.com/Hypertopic/HyperGlosae/wiki/Traduire-à-plusieurs-un-texte,-passage-par-passage))
 2. Créer un document composite avec les différentes traductions en colonnes, pour mieux les comparer
 3. Laisser  sous forme de commentaires une trace de ses étonnements vis-à-vis de ce texte ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Laisser-sous-forme-de-commentaires-une-trace-de-ses-étonnements-vis%E2%80%90à%E2%80%90vis-de-ce-texte))
 
