@@ -12,6 +12,6 @@
 1. Créer son compte et se connecter ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Créer-son-compte-et-se-connecter))
 1. Rédiger son premier compte-rendu et inviter son binôme à l'éditer ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Rédiger-son-premier-compte-rendu-et-inviter-son-binôme-à-l'éditer))
 3. Rédiger un compte-rendu ancré dans un autre ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Rédiger-un-compte-rendu-ancré-dans-un-autre))
-4. Déposer votre transcription de l'entretien et numéroter ses passages ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-votre-transcription-de-l'entretien-et-numéroter-ses-passages))
+4. Déposer sa transcription de l'entretien et numéroter ses passages ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-votre-transcription-de-l'entretien-et-numéroter-ses-passages))
 5. Étiqueter l'entretien ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Étiqueter-l'entretien))
 6. Déposer un diagramme
