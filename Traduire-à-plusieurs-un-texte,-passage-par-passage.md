@@ -11,5 +11,5 @@ https://github.com/user-attachments/assets/41d638e8-c65a-4cdb-9d60-afa06b66f4ed
 https://github.com/user-attachments/assets/e4bcbce5-3958-4396-8ad4-7ba9af2ab875
 
 > [!TIP] 
-> Rafraichissez la page si vous souhaitez voir les passages traduits par vos co-éditeurs
+> Rafraichissez la page si vous souhaitez voir les passages traduits par vos co-éditeurs.
 
