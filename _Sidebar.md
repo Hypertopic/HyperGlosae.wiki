@@ -7,7 +7,7 @@
 1. Traduire à plusieurs un texte, passage par passage ([vidéos](https://github.com/Hypertopic/HyperGlosae/wiki/Traduire-à-plusieurs-un-texte,-passage-par-passage))
 2. Créer un document composite avec en colonnes les traductions choisies, pour mieux les comparer ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Créer-un-document-composite))
 3. Laisser  sous forme de commentaires une trace de ses étonnements vis-à-vis de ce texte ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Laisser-sous-forme-de-commentaires-une-trace-de-ses-étonnements-vis%E2%80%90à%E2%80%90vis-de-ce-texte))
-4. Consulter le réseau de ses propres documents et le compléter en plaçant des marque-pages sur les documents jugés dignes d'intérêt ([vidéo]())
+4. Consulter le réseau de ses propres documents et le compléter en plaçant des marque-pages sur les documents jugés dignes d'intérêt ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Consulter-le-réseau-de-ses-propres-documents-et-le-compléter))
 
 ## À partir d'un entretien, modéliser une organisation et ses métiers 
 1. Créer son compte et se connecter ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Créer-son-compte-et-se-connecter))
