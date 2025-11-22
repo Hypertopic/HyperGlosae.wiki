@@ -15,4 +15,4 @@
 3. Rédiger un compte-rendu ancré dans un autre ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Rédiger-un-compte-rendu-ancré-dans-un-autre))
 4. Déposer sa transcription de l'entretien et numéroter ses passages ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-sa-transcription-de-l'entretien-et-numéroter-ses-passages))
 5. Étiqueter l'entretien ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Étiqueter-l'entretien))
-6. Déposer un diagramme
+6. Déposer un diagramme ([vidéo](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-un-diagramme))
