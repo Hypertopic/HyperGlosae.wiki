@@ -1,5 +1,5 @@
 __Pour__ les travailleuses intellectuelles<br/>
-__qui__ produisent des documents qui en interprètent d'autres,<br/>
+__qui__ produisent des documents interprétant d'autres documents,<br/>
 __notre logiciel est une__ plateforme Web de carnets de bord (*blogs*)<br/>
 __qui permet__ à n'importe quelle lectrice d'un document
 d'en écrire des commentaires ou des adaptations (si besoin avec des co-autrices)
