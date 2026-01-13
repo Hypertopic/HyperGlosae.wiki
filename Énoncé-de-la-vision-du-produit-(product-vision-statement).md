@@ -1,7 +1,7 @@
 __POUR__ les travailleuses intellectuelles<br/>
 __QUI__ produisent des documents interprétant d'autres documents,<br/>
 __NOTRE LOGICIEL EST__ une plateforme Web de carnets de bord (*blogs*)<br/>
-__QUI PERMET__ à n'importe quelle lectrice d'un document
+__PERMETTANT__ à n'importe quelle lectrice d'un document
 d'en écrire des commentaires ou des adaptations (si besoin avec des co-autrices)
 et de les rendre visibles aux autres lectrices du document.
 
