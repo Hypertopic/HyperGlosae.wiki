@@ -1,6 +1,6 @@
 __Pour__ les travailleurs intellectuels <br/>
 __qui__ produisent des documents qui en interprètent d'autres,<br/>
-*Hyperglosae* __est une__ plateforme Web de carnets de bord (*blogs*)<br/>
+__notre logiciel est une__ plateforme Web de carnets de bord (*blogs*)<br/>
 __qui permet__ de lire un document,
 d'en écrire des commentaires ou des adaptations
 et de les rendre visibles aux autres lecteurs.
