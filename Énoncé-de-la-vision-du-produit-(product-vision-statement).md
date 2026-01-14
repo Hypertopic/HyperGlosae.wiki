@@ -21,8 +21,8 @@ __PERMETTANT__ à n'importe quelle lectrice d'un document
 d'en écrire des commentaires ou des adaptations
 visibles aux autres lectrices du document.
 
-__À LA DIFFÉRENCE DE_ GoogleDocs
+__À LA DIFFÉRENCE DE__ GoogleDocs
 ...
 
-__À LA DIFFÉRENCE DE_ Hypothes.is
+__À LA DIFFÉRENCE DE__ Hypothes.is
 ...
