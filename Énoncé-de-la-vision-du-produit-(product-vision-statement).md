@@ -15,7 +15,7 @@ __À LA DIFFÉRENCE DES__ autres plateformes de blogs (y compris dans leurs vari
 ---
 
 __POUR__ les travailleuses intellectuelles<br/>
-__QUI__ interprétent d'autres documents,<br/>
+__QUI__ interprétent des documents,<br/>
 __NOTRE LOGICIEL EST__ une application Web d'annotation sociale<br/>
 __PERMETTANT__ à n'importe quelle lectrice d'un document
 d'en écrire des commentaires ou des adaptations
