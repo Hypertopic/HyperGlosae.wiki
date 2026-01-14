@@ -21,8 +21,8 @@ __PERMETTANT__ à n'importe quelle lectrice d'un document
 d'en écrire des commentaires ou des adaptations
 visibles aux autres lectrices du document.
 
-__À LA DIFFÉRENCE DE__ Google Docs et Hypothes.is
-- l'ensemble des notes marginales formant une interprétation peut être lue en continuité,
+__À LA DIFFÉRENCE DE__ *Google Docs* et *Hypothes.is*
+- l'ensemble des notes marginales formant une même interprétation peut être lue en continuité,
 - cette interprétation est elle-même un document qui peut être commenté et adapté ;
 - cette interprétation peut avoir plusieurs auteurs (et éditeurs),
 - un fragment à commenter ou adapter peut être défini également dans une vidéo ou une image.
