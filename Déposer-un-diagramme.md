@@ -7,7 +7,7 @@ https://github.com/user-attachments/assets/0ad9e59d-f363-4fb9-a59e-8518c80bfcfd
 ### 3. Télédéposer votre diagramme
 
 > [!WARNING]
-> Le fichier doit dans être dans un format d'image Web : PNG, JPEG ou GIF uniquement.
+> Le fichier doit dans être dans un format d'image reconnu par les navigateurs : PNG, SVG, JPEG ou GIF.
 
 https://github.com/user-attachments/assets/9ce4a1ea-5dc4-44f3-9778-e7c53d005ee2
 
