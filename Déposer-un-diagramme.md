@@ -4,7 +4,11 @@ https://github.com/user-attachments/assets/e449185e-fc94-484d-a75d-7fcd4575a878
 ### 2. Modifier ses métadonnées pour indiquer son titre
 https://github.com/user-attachments/assets/0ad9e59d-f363-4fb9-a59e-8518c80bfcfd
 
-### 3. Télédéposer votre diagramme (dans un format d'image Web : PNG, JPEG ou GIF uniquement)
+### 3. Télédéposer votre diagramme
+
+> [!WARNING]
+> Le fichier doit dans être dans un format d'image Web : PNG, JPEG ou GIF uniquement.
+
 https://github.com/user-attachments/assets/9ce4a1ea-5dc4-44f3-9778-e7c53d005ee2
 
 ### 4. Ajouter au bas du diagramme un "slogan" qui le résume
