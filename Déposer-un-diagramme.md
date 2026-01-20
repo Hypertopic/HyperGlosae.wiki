@@ -12,5 +12,9 @@ https://github.com/user-attachments/assets/0ad9e59d-f363-4fb9-a59e-8518c80bfcfd
 https://github.com/user-attachments/assets/9ce4a1ea-5dc4-44f3-9778-e7c53d005ee2
 
 ### 4. Ajouter au bas du diagramme un "slogan" qui le résume
+
+> [!WARNING]
+> Si vous êtes amenés à changer la référence à l'image attention à garder la syntaxe de Markdown à savoir `![Description pour les mal-voyants](HTTP-URI)` (en particulier ne supprimez pas le point d'exclamation).
+
 https://github.com/user-attachments/assets/dca3b7b9-546e-405b-b4cf-8f65090134b3
 
