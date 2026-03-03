@@ -8,6 +8,8 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Arthur DE PETIGNY SAINT ROMAIN (@AdePeti)`
 - `Gabriel DOSNE (@gd-utt)`
 - `Mathys LEMORT (@Mathys-Lemort)`
+- `Flavien VIDAL (@Flavien-Vidal)`
+- `Florian PANCHOT (@panchotf)`
 
 ## Parcours utilisateur (*user journey*)
 
