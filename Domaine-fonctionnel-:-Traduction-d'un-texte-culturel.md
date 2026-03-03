@@ -1,4 +1,4 @@
-# Domaine fonctionnel : `Intitulé`
+# Domaine fonctionnel : `Traduction d'un texte culturel`
 
 __Partie prenante principale (*main stakeholder*)__ :
 `Philippe LACOUR (@philacour)`
