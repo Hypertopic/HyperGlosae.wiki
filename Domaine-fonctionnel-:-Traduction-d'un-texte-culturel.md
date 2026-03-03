@@ -1,0 +1,20 @@
+# Domaine fonctionnel : `Intitulé`
+
+__Partie prenante principale (*main stakeholder*)__ :
+`Philippe LACOUR (@philacour)`
+
+__Équipe fonctionnelle (*feature team*)__ : 
+- `Morgane VIALA (@lysakolie)`
+- `Arthur DE PETIGNY SAINT ROMAIN (@...)`
+- `
+
+## Parcours utilisateur (*user journey*)
+
+1. `Action de l'usager`
+
+  `screencast`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+2. `...`
