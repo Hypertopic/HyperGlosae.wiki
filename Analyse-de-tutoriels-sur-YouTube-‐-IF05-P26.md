@@ -14,11 +14,18 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateur (*user journey*)
 
-1. `Action de l'usager`
+1. `Création d'un document et ajout d'une vidéo`
+  
+https://github.com/user-attachments/assets/9b9395ce-45ac-4533-b879-366880e6af44
 
-  `screencast`
+2. `Création d'un glose et fragmentation de la vidéo avec un commentaire`
+
+https://github.com/user-attachments/assets/5ee0ac7b-c32b-4fa4-bc78-1e34a6237e02
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > `Difficulté dans le séquençage de la vidéo.`
 
-2. `...`
+
+
+
+
