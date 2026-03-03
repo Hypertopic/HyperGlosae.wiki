@@ -4,11 +4,13 @@ __Partie prenante principale (*main stakeholder*)__ :
 `Margaux Cœuret (@Mcoeuret)`
 
 __Équipe fonctionnelle (*feature team*)__ : 
-- `Samella Leukouo (@Samellaperes)`
-- `Othmane Houasli (@othmaneutt)`
-- `Vanelle Fotso (@)
 - `Lakhdar Berache (@aminssutt)`
+- `Corentin Chartier (@CocoChart)`
+- `Vanelle Fotso (@)
+- `Othmane Houasli (@othmaneutt)`
+- `Samella Leukouo (@Samellaperes)`
 - `Enguerrand Lucat (@Engu-s)`
+
 
 ## Parcours utilisateur (*user journey*)
 
