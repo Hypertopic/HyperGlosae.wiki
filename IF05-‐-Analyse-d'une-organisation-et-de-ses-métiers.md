@@ -8,6 +8,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Othmane Houasli (@othmaneutt)`
 - `Vanelle Fotso (@)
 - `Lakhdar Berache (@aminssutt)`
+- `Enguerrand Lucat (@Engu-s)`
 
 ## Parcours utilisateur (*user journey*)
 
