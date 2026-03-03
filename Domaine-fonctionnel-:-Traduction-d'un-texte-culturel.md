@@ -7,6 +7,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Morgane VIALA (@lysakolie)`
 - `Arthur DE PETIGNY SAINT ROMAIN (@AdePeti)`
 - `Gabriel DOSNE (@gd-utt)`
+- `Mathys LEMORT (@Mathys-Lemort)`
 
 ## Parcours utilisateur (*user journey*)
 
