@@ -7,7 +7,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Samella Leukouo (@Samellaperes)`
 - `Othmane Houasli (@othmaneutt)`
 - `Vanelle Fotso (@)
-- 
+- `Lakhdar Berache (@aminssutt)`
 
 ## Parcours utilisateur (*user journey*)
 
