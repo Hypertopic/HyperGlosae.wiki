@@ -4,7 +4,7 @@ __Partie prenante principale (*main stakeholder*)__ :
 `Philippe LACOUR (@philacour)`
 
 __Équipe fonctionnelle (*feature team*)__ : 
-- `Morgane VIALA (@lysakolie)`
+- `Morgane VIALA (@Lysakolie)`
 - `Arthur DE PETIGNY SAINT ROMAIN (@AdePeti)`
 - `Gabriel DOSNE (@gd-utt)`
 - `Mathys LEMORT (@Mathys-Lemort)`
