@@ -1,5 +1,3 @@
-TEST
-
 [**HyperGlosae** : Qu'est-ce que c'est ? À quoi ça sert ?](https://github.com/Hypertopic/HyperGlosae/wiki)
 
 # Parcours d'utilisateurs
