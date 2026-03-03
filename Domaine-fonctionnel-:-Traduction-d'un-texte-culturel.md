@@ -5,7 +5,7 @@ __Partie prenante principale (*main stakeholder*)__ :
 
 __Équipe fonctionnelle (*feature team*)__ : 
 - `Morgane VIALA (@lysakolie)`
-- `Arthur DE PETIGNY SAINT ROMAIN (@...)`
+- `Arthur DE PETIGNY SAINT ROMAIN (@AdePeti)`
 - `Gabriel DOSNE (@gd-utt)`
 
 ## Parcours utilisateur (*user journey*)
