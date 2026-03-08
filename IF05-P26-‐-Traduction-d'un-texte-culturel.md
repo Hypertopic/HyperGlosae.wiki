@@ -33,13 +33,26 @@ __Équipe fonctionnelle (*feature team*)__ :
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+
+
 5. `break_into_passages`
-`screencast`
+
+a. `Numérotation automatique des passages`
+
+https://github.com/user-attachments/assets/256bae8d-c4cc-4201-bb86-7ea98eec20d5
+
+b. `Numérotation manuelle des passages`
+
+https://github.com/user-attachments/assets/3506d80a-f24b-4d43-bb92-5a9be44fb3d5
+
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > Quand il y a un saut de ligne entre deux paragraphes, le numérotage automatique comptabilise la ligne vide comme un passage.
+  > 
+
 6. `edit_passage`
-`screencast`
+
+https://github.com/user-attachments/assets/ee5944df-2757-4721-9ec0-67b809199731
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
