@@ -59,6 +59,7 @@ https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
   > `Difficulté dans le parcours`
 
 9. `Lier à un autre document `
+
 https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
 
 10. `comment_fragment`
