@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/c4b9ae0f-119c-4d32-89f8-19349099e225
 https://github.com/user-attachments/assets/bbcb2db4-0991-47f9-995f-157d221f6b48
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > Difficulté à trouver l'option pour valider les modifications.
 
 7. **Action** (`feature`)
 
