@@ -39,6 +39,10 @@ https://github.com/user-attachments/assets/ebd7e82b-6fe2-4c8b-a5ed-6ddd7579f060
 
  
 
+https://github.com/user-attachments/assets/9631a864-64d3-4c36-8516-849d6d442aab
+
+
+
 4. `Modification des métadonnées`
 
 
@@ -46,6 +50,9 @@ https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
 
 5. `edit_content`
 `screencast`
+
+https://github.com/user-attachments/assets/5be38be4-fb04-41b9-b8ba-323bb88ec83f
+
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
