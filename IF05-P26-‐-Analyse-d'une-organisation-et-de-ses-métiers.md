@@ -20,7 +20,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 https://github.com/user-attachments/assets/48d2e95c-af85-4e0a-bdef-c65bdcddea6a
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours:` - Il faut cliquer sur un bouton pour pouvoir ajouter le titre et le nom de l'auteur. Cependant, ce n'est pas instinctif. 
+  > `Difficulté dans le parcours:`
 
 2. **Ouvrir le document** (`open_document.feature`)
 
