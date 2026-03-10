@@ -57,20 +57,26 @@ https://github.com/user-attachments/assets/ee5944df-2757-4721-9ec0-67b809199731
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 7. `link_document`
-`screencast`
+
+https://github.com/user-attachments/assets/5644688f-3541-4155-a339-550fe4a913db
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+  > Aucune difficulté particulière
 8. `focus_on_document`
-`screencast`
+
+https://github.com/user-attachments/assets/149f9f55-21fc-49a2-9cdf-076c4a14f7e1
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+  > Le bouton "open document" n'est pas clair sur ce qu'il fait, peut-être que "expand document" serait mieux ?
 9. `set_type`
-`screencast`
+
+https://github.com/user-attachments/assets/133496d3-10a2-438b-914d-c563e529d1c7
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+  > Si on focus le document qui vient de recevoir un nouveau type, le type ne s'affiche pas avant d'avoir rafraîchit la page
 10. `set_license`
 `screencast`
 
