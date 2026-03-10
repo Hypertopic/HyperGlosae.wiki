@@ -33,5 +33,7 @@ https://github.com/user-attachments/assets/5ee0ac7b-c32b-4fa4-bc78-1e34a6237e02
 - Ajout d'un bouton/option pour ajouter une vidéo.
 - Ajout d'un bouton/option pour faciliter le séquençage d'une vidéo.
 - Ajout d'une identification pour les vidéos dans les commentaires (Objectif : commenter plusieurs vidéos présentent sur une page).
+- Ajout d'une option pour ouvrir les gloses parentes pour pouvoir rédiger sans faire d'aller-retour. Exemple ci-dessous : 
+<img width="1493" height="356" alt="image" src="https://github.com/user-attachments/assets/5ddccc41-5237-444c-8cc2-3e2b5caaf1fc" />
 
 
