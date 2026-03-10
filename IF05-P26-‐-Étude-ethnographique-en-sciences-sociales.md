@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/9631a864-64d3-4c36-8516-849d6d442aab
 
 
 
-4. `Modification des métadonnées`
+4. `edit metadata`
 
 
 https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
