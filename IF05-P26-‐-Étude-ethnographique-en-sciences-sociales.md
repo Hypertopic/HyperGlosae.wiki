@@ -60,7 +60,7 @@ Cette fonctionnalité nous permet d'ajouter une photo.
 
 https://github.com/user-attachments/assets/dacf8885-c734-4747-bbd5-8dd0049616bb
 
-** A améliorer : **
+**A améliorer:**
 _Il serait important de rendre le bouton d'ajout de photo plus simple d'accès ET permettre d'ajouter plus de une photo par document._
 
 
@@ -104,12 +104,8 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
   https://github.com/user-attachments/assets/5c45c19c-7ba2-4872-a437-88dfaa0a3324
 
-14. `set type`
 
-  > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
-
-15. `show fragment`
+14. `show fragment`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
