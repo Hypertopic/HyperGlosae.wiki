@@ -85,6 +85,9 @@ https://github.com/user-attachments/assets/0396154e-9701-4d58-9db1-5eaf5800c5c0
 
 11. `invite editor`
 
+https://github.com/user-attachments/assets/7617ba86-6ee2-4569-802e-82e1ea8c7f27
+
+
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
