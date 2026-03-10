@@ -14,6 +14,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateur (*user journey*)
 
+
 1. **Créer un document** (`create_document.feature`)
 
   `screencast`
@@ -37,9 +38,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 4. **Etiqueter le texte** (`comment_fragment.feature`)
 
-
-
-  `screencast`
+  https://github.com/user-attachments/assets/b79a1f84-4f74-4137-9acd-ba525e7887e8
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
