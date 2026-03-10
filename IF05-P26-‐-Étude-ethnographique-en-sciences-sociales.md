@@ -107,6 +107,23 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
   > `Difficulté dans le parcours`
 
 
+12. `set licence`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+13. `set type`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+14. `show fragment`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+
+
 
 
 
