@@ -24,10 +24,6 @@ Réalisation:
 1. `create_document`
 `screencast`
 
-Création d'une glose 
-
-https://github.com/user-attachments/assets/48507184-ebd9-49a3-a53f-8623bf47621a
-
 
 
 2. `Focus on the document` 
@@ -76,8 +72,8 @@ https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
 10. `comment_fragment`
 `screencast`
 
-  > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+https://github.com/user-attachments/assets/ab7d1663-d6a4-4e1b-857d-1cb40aec20b1
+
 
 
 
@@ -87,6 +83,9 @@ https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+
+
+
 
 12. `invite editor`
 
