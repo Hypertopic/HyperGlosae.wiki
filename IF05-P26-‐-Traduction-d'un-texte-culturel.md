@@ -26,6 +26,7 @@ __Équipe fonctionnelle (*feature team*)__ :
   > `Difficulté dans le parcours`
 
 3. `edit_content`
+
 https://github.com/user-attachments/assets/b45c4953-cfa5-4e2e-b570-e7270a2c1076
 
   > [!IMPORTANT] 
@@ -33,6 +34,7 @@ https://github.com/user-attachments/assets/b45c4953-cfa5-4e2e-b570-e7270a2c1076
   > Aucune
 
 4. `edit_metadata`
+
 https://github.com/user-attachments/assets/b8859ffa-9d85-4ea4-8282-bfe21efc11fd
 
 
