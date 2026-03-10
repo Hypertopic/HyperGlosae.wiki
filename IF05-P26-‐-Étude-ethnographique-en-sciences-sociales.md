@@ -21,7 +21,7 @@ Déroulé du parcours:
 
 
 Réalisation:
-1. `create_document`
+1. Nom de la fonctionnalité : `create_document` - Création d'un document
 
 A votre arrivée sur Hyperglosae, il est possible de créer un nouveau document, la vidéo ci-dessous présente comment réaliser l'action.
 
