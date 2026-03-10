@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/48d2e95c-af85-4e0a-bdef-c65bdcddea6a
 
   https://github.com/user-attachments/assets/b79a1f84-4f74-4137-9acd-ba525e7887e8
 
-  > [!Difficulté] 
+  > [!IMPORTANT] 
   > Difficile de trouver l'option
 
 5. **Lier un autre document** (`link_document.feature`)
