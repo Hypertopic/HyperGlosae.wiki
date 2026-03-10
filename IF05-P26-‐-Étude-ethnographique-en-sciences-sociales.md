@@ -16,5 +16,10 @@ __Équipe fonctionnelle (*feature team*)__ :
 1. `create_document`
 `screencast`
 
+2. Modification des métadonnées 
+
+
+https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+
