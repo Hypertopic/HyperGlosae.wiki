@@ -79,6 +79,7 @@ https://github.com/user-attachments/assets/149f9f55-21fc-49a2-9cdf-076c4a14f7e1
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
   > Le bouton "open document" n'est pas clair sur ce qu'il fait, peut-être que "expand document" serait mieux ?
+  > Le bouton "focus document" utilise une icône de marque-page, il n'est donc pas simple de comprendre ce qu'il fait avant d'avoir cliqué dessus.
 
 9. `set_type`
 
