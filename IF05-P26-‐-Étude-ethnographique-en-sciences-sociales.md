@@ -56,10 +56,12 @@ https://github.com/user-attachments/assets/5be38be4-fb04-41b9-b8ba-323bb88ec83f
 
 5. `add_picture`
 
-_Il serait important de rendre le bouton d'ajout de photo plus simple d'accès._
+Cette fonctionnalité nous permet d'ajouter une photo.
 
 https://github.com/user-attachments/assets/dacf8885-c734-4747-bbd5-8dd0049616bb
 
+** A améliorer : **
+_Il serait important de rendre le bouton d'ajout de photo plus simple d'accès ET permettre d'ajouter plus de une photo par document._
 
 
 
