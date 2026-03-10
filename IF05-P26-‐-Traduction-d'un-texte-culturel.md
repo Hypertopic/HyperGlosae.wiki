@@ -128,4 +128,5 @@ https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
   > Aucune
 
 ## Difficultés rencontrées 
-- - Les sauts de ligne sont comptés comme des passages ET c'est impossible de supprimer/ajouter un passage.
+- Les sauts de ligne sont comptés comme des passages ET c'est impossible de supprimer/ajouter un passage.
+- Clarifier le fonctionnement du passage d'une glose à une autre, l'ouverture d'une glose en marge : mieux distinguer les deux fonctionnalités
