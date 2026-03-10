@@ -57,6 +57,11 @@ https://github.com/user-attachments/assets/5be38be4-fb04-41b9-b8ba-323bb88ec83f
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
+5. `add_picture`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
 
 6. `break_into_passages`
 
