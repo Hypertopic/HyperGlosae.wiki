@@ -59,6 +59,7 @@ https://github.com/user-attachments/assets/7f7a88c9-d22a-4198-9d27-5c672905f041
 
 7. **Edit metadata** (`[edit_metadata.feature]`)
 
+https://github.com/user-attachments/assets/d422a43d-fba2-4023-83aa-111562a070f7
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
