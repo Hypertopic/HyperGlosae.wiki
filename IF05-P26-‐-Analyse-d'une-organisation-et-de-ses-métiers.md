@@ -17,7 +17,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 1. **Créer un document** (`create_document.feature`)
 
-  `screencast`
+https://github.com/user-attachments/assets/48d2e95c-af85-4e0a-bdef-c65bdcddea6a
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours:` - Il faut cliquer sur un bouton pour pouvoir ajouter le titre et le nom de l'auteur. Cependant, ce n'est pas instinctif. 
