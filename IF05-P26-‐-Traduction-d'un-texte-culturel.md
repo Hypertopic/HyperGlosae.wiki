@@ -125,3 +125,6 @@ https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
   > Aucune
+
+## Difficultés rencontrées 
+- - Les sauts de ligne sont comptés comme des passages ET c'est impossible de supprimer/ajouter un passage.
