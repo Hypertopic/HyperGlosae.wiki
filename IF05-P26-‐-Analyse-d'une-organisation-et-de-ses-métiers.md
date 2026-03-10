@@ -31,7 +31,9 @@ https://github.com/user-attachments/assets/48d2e95c-af85-4e0a-bdef-c65bdcddea6a
 
 3. **Rédiger un contenu** (`edit_content.feature`)
 
-  `screencast`
+
+https://github.com/user-attachments/assets/4b8bdd29-428a-41fb-a495-249e6429d609
+
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
