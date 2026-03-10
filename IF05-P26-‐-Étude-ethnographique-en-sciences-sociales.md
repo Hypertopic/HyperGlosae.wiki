@@ -81,6 +81,9 @@ https://github.com/user-attachments/assets/0396154e-9701-4d58-9db1-5eaf5800c5c0
 
 10. `bookmark`
 
+https://github.com/user-attachments/assets/9be06f04-013a-4413-a232-c8cdb664d3d2
+
+
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
