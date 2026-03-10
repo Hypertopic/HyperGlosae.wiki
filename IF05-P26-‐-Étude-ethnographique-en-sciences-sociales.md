@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
 https://github.com/user-attachments/assets/5be38be4-fb04-41b9-b8ba-323bb88ec83f
 
 
-5. `add_picture`
+6. `add_picture`
 
 Cette fonctionnalité nous permet d'ajouter une photo.
 
@@ -65,37 +65,34 @@ _Il serait important de rendre le bouton d'ajout de photo plus simple d'accès E
 
 
 
-6. `break_into_passages`
+7. `break_into_passages`
 
 https://github.com/user-attachments/assets/a2d89ee7-ac38-4c12-a2a9-907eafe62e7d
 
-7. `edit_passage`
+8. `edit_passage`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
 
-8. `Lier à un autre document `
+9. `link document`
 
 https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
 
-9. `comment_fragment`
+10. `comment_fragment`
 
 https://github.com/user-attachments/assets/0396154e-9701-4d58-9db1-5eaf5800c5c0
 
 
-
-10. `bookmark`
+11. `bookmark`
 
 https://github.com/user-attachments/assets/9be06f04-013a-4413-a232-c8cdb664d3d2
 
 
+12. `invite editor`
+
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
-
-
-
-11. `invite editor`
 
 https://github.com/user-attachments/assets/7617ba86-6ee2-4569-802e-82e1ea8c7f27
 
@@ -103,23 +100,17 @@ A la suite de l'invitation, voici la vue de la personne invitée, elle peut donc
 
 https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
-
-
-  > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
-
-
-12. `set licence`
+13. `set licence`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-13. `set type`
+14. `set type`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-14. `show fragment`
+15. `show fragment`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
