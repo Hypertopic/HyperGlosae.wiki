@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/48d2e95c-af85-4e0a-bdef-c65bdcddea6a
 
 2. **Ouvrir le document** (`open_document.feature`)
 
-  `screencast`
+https://github.com/user-attachments/assets/72ffd106-c43a-416b-82a3-c6b8491f82d8
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
