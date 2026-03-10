@@ -88,7 +88,8 @@ https://github.com/user-attachments/assets/133496d3-10a2-438b-914d-c563e529d1c7
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 12. `open_uri`
-`screencast`
+
+https://github.com/user-attachments/assets/4ee5f533-4b36-4031-8571-1a374eaf7b56
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
