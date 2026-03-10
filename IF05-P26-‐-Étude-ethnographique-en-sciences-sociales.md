@@ -79,7 +79,7 @@ https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
 10. `comment_fragment`
 `screencast`
 
-https://github.com/user-attachments/assets/de8ee6fa-0c35-42c3-98ab-e15899c58d22
+https://github.com/user-attachments/assets/0396154e-9701-4d58-9db1-5eaf5800c5c0
 
 
 
@@ -90,6 +90,7 @@ https://github.com/user-attachments/assets/de8ee6fa-0c35-42c3-98ab-e15899c58d22
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+
 
 
 
