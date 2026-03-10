@@ -62,7 +62,7 @@ https://github.com/user-attachments/assets/3506d80a-f24b-4d43-bb92-5a9be44fb3d5
 https://github.com/user-attachments/assets/ee5944df-2757-4721-9ec0-67b809199731
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > `Il est impossible de supprimer ou d'ajouter des passages.`
 
 7. `link_document`
 
