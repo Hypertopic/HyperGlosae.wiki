@@ -9,7 +9,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Nourhane Boudaoud (@NourhaneBoudaoud)`
 - `Enzo Mougin (@LeMouj)`
 - `Zheng Qi (@ZHENG-Qi625)`
-- `LI Zhenpeng (@LZPxka)`
+- `LI Zhenpeng (@LZPxka⚠️)`  
 
 
 ## Parcours utilisateur (*user journey*)
