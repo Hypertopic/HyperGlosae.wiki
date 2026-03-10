@@ -24,6 +24,10 @@ Réalisation:
 1. `create_document`
 
 
+https://github.com/user-attachments/assets/99a5a6b8-4966-4d07-9540-e11a603a981b
+
+
+
 
 2. `Focus on the document` 
 
