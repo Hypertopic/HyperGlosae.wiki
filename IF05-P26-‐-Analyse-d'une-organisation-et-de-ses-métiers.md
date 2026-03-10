@@ -34,7 +34,9 @@ https://github.com/user-attachments/assets/72ffd106-c43a-416b-82a3-c6b8491f82d8
 https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > `Difficulté dans le parcours : Si on supprime les trois points prédéfinis, on ne peut plus rédiger de contenu.
+
+Ticket : bug.`
 
 4. **Etiqueter le texte** (`comment_fragment.feature`)
 
