@@ -109,6 +109,7 @@ https://github.com/user-attachments/assets/133496d3-10a2-438b-914d-c563e529d1c7
   > Le bouton pour commenter un fragment n'a pas une assez grande zone d'activation, il est donc compliqué d'appuyer dessus. La fonctionnalité de commentaire est peut être un peu trop dur à accéder puisqu'il faut de nombreuses étapes.
 
 14. `delete_reference`
+
 https://github.com/user-attachments/assets/23f16d3b-4324-4a53-afdc-a2579edaca01
 
   > [!IMPORTANT] 
@@ -116,6 +117,7 @@ https://github.com/user-attachments/assets/23f16d3b-4324-4a53-afdc-a2579edaca01
   > Aucune
 
 15. `bookmark`
+
 https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
 
   > [!IMPORTANT] 
