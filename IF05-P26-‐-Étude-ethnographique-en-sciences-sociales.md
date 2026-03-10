@@ -57,8 +57,7 @@ https://github.com/user-attachments/assets/5be38be4-fb04-41b9-b8ba-323bb88ec83f
 
 6. `break_into_passages`
 
-  > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+https://github.com/user-attachments/assets/a2d89ee7-ac38-4c12-a2a9-907eafe62e7d
 
 7. `edit_passage`
 
@@ -91,6 +90,9 @@ https://github.com/user-attachments/assets/7617ba86-6ee2-4569-802e-82e1ea8c7f27
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+
+
+
 
 
 
