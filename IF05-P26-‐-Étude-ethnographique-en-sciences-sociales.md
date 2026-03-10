@@ -24,6 +24,10 @@ Réalisation:
 1. `create_document`
 `screencast`
 
+Création d'une glose 
+
+https://github.com/user-attachments/assets/48507184-ebd9-49a3-a53f-8623bf47621a
+
 
 
 2. `Focus on the document` 
