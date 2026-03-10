@@ -16,15 +16,65 @@ __Équipe fonctionnelle (*feature team*)__ :
 1. `create_document`
 `screencast`
 
-2. `Modification des métadonnées`
+
+
+2. `Focus on the document` 
+
+
+https://github.com/user-attachments/assets/ebd7e82b-6fe2-4c8b-a5ed-6ddd7579f060
+
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+3. `open_document`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+4. `Modification des métadonnées`
 
 
 https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
 
-3. `Focus on the document` 
+5. `edit_content`
+`screencast`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
 
 
-https://github.com/user-attachments/assets/ebd7e82b-6fe2-4c8b-a5ed-6ddd7579f060
+6. `break_into_passages`
+
+  > [!IMPORTANT] 
+
+7. `edit_passage`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+8. `focus_on_document`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+9. `comment_fragment`
+`screencast`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+
+
+
+10. `bookmark`
+  `screencast`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+11. `invite editor`
+
 
 
   > [!IMPORTANT] 
