@@ -86,6 +86,9 @@ https://github.com/user-attachments/assets/0396154e-9701-4d58-9db1-5eaf5800c5c0
 
 https://github.com/user-attachments/assets/7617ba86-6ee2-4569-802e-82e1ea8c7f27
 
+A la suite de l'invitation, voici la vue de la personne invitée, elle peut donc accéder au document et le modifier ! 
+https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
+
 
 
   > [!IMPORTANT] 
