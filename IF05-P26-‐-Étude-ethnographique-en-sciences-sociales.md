@@ -13,6 +13,14 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateur (*user journey*)
 
+Déroulé du parcours:
+1. Créer un document
+2. Ajouter les métadonnées
+3. Le relier à un document existant (si souhaité)
+4. Choisir le document dit "de focus"
+
+
+Réalisation:
 1. `create_document`
 `screencast`
 
