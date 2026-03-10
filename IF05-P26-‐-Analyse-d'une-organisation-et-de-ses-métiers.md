@@ -45,14 +45,14 @@ https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
 5. **Lier un autre document** (`link_document.feature`)
 
-https://github.com/user-attachments/assets/7f7a88c9-d22a-4198-9d27-5c672905f041
+https://github.com/user-attachments/assets/c4b9ae0f-119c-4d32-89f8-19349099e225
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
 6. **Edit metadata** (`[edit_metadata.feature]`)
 
-https://github.com/user-attachments/assets/d422a43d-fba2-4023-83aa-111562a070f7
+https://github.com/user-attachments/assets/bbcb2db4-0991-47f9-995f-157d221f6b48
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
