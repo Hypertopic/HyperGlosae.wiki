@@ -31,9 +31,7 @@ https://github.com/user-attachments/assets/48d2e95c-af85-4e0a-bdef-c65bdcddea6a
 
 3. **Rédiger un contenu** (`edit_content.feature`)
 
-
-https://github.com/user-attachments/assets/4b8bdd29-428a-41fb-a495-249e6429d609
-
+https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
