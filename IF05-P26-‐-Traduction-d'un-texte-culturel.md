@@ -78,12 +78,16 @@ https://github.com/user-attachments/assets/133496d3-10a2-438b-914d-c563e529d1c7
   > `Difficulté dans le parcours`
   > Si on focus le document qui vient de recevoir un nouveau type, le type ne s'affiche pas avant d'avoir rafraîchit la page
 10. `set_license`
-`screencast`
+
+https://github.com/user-attachments/assets/652d34ff-df38-49e5-b0f2-3179fac7ddd1
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 11. `invite editor`
-`screencast`
+
+
+https://github.com/user-attachments/assets/2be4d5ab-c192-4294-b5a9-f6ef27571882
+
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
