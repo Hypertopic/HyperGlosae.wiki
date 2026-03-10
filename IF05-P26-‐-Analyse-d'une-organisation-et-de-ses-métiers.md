@@ -19,7 +19,7 @@ __Équipe fonctionnelle (*feature team*)__ :
   `screencast`
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > `Difficulté dans le parcours:` - Il faut cliquer sur un bouton pour pouvoir ajouter le titre et le nom de l'auteur. Cependant, ce n'est pas instinctif. 
 
 2. **Ouvrir le document** (`open_document.feature`)
 
