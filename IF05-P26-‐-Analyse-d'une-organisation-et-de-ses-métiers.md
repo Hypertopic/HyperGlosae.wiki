@@ -41,8 +41,8 @@ https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
   https://github.com/user-attachments/assets/b79a1f84-4f74-4137-9acd-ba525e7887e8
 
   > [!IMPORTANT] 
-  > Difficile de trouver l'option
-  > Il faut fragmenter le texte original ET le commentaire
+  > Difficile de trouver l'option.
+  Il faut fragmenter le texte original ET le commentaire.
 
 
 5. **Lier un autre document** (`link_document.feature`)
