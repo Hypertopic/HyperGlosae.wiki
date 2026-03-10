@@ -42,22 +42,21 @@ https://github.com/user-attachments/assets/b8859ffa-9d85-4ea4-8282-bfe21efc11fd
   > `Difficulté dans le parcours`
   > Si on cherche la fonctionnalité, ce n'est pas évident de la trouver par soi-même. Il semble possible de modifier à souhait mais toute suppression ne fonctionne pas, et ce sans retour utilisateur ce qui est déroutant. Il pourrait être intéressant de pouvoir set up le titre de la glose à son ouverture.
 
-5. `break_into_passages`
+5. `Segmentation d'un document en passages`
 
-a. `Numérotation automatique des passages`
+a. `Numérotation automatique`
 
 https://github.com/user-attachments/assets/256bae8d-c4cc-4201-bb86-7ea98eec20d5
 
-b. `Numérotation manuelle des passages`
+b. `Numérotation manuelle`
 
 https://github.com/user-attachments/assets/3506d80a-f24b-4d43-bb92-5a9be44fb3d5
 
 
   > [!IMPORTANT] 
   > Quand il y a un saut de ligne entre deux paragraphes, le numérotage automatique comptabilise la ligne vide comme un passage.
-  > 
 
-6. `edit_passage`
+6. `Modification d'un passage`
 
 https://github.com/user-attachments/assets/ee5944df-2757-4721-9ec0-67b809199731
 
