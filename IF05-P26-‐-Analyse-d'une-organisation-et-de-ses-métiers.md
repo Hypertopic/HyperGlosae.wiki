@@ -14,28 +14,35 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateur (*user journey*)
 
-1. **Créer un document** (`create_document_feature`)
+1. **Créer un document** (`create_document.feature`)
 
   `screencast`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-2. **Rédiger un contenu** (`edit_content_feature`)
+2. **Ouvrir le document** (`open_document.feature`)
 
   `screencast`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-3. **Action** (`feature`)
+3. **Rédiger un contenu** (`edit_content.feature`)
 
   `screencast`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-4. **Action** (`feature`)
+4. **Lier un autre document** (`link_document.feature`)
+
+  `screencast`
+
+  > [!IMPORTANT] 
+  > `Difficulté dans le parcours`
+
+5. **Action** (`feature`)
 
   `screencast`
 
