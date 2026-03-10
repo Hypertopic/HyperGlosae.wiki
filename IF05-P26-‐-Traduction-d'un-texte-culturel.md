@@ -108,7 +108,7 @@ https://github.com/user-attachments/assets/133496d3-10a2-438b-914d-c563e529d1c7
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
-  > Le bouton pour commenter un fragment n'a pas une assez grande zone d'activation, il est donc compliqué d'appuyer dessus. La fonctionnalité de commentaire est peut être un peu trop dur à accéder puisqu'il faut de nombreuses étapes.
+  > Le bouton pour commenter un fragment n'a pas une assez grande zone d'activation, il est donc compliqué d'appuyer dessus. La fonctionnalité de commentaire est peut être un peu trop dur à accéder puisqu'il faut de nombreuses étapes. Le formatage du commentaire est inconsistant. En ajoutant des sauts de lignes à différents endroits et des crochet n'importe ou, tout peux devenir des commentaires.
 
 14. `delete_reference`
 
