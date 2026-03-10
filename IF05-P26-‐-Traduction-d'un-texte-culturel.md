@@ -14,15 +14,21 @@ __Équipe fonctionnelle (*feature team*)__ :
 ## Parcours utilisateur (*user journey*)
 
 1. `create_document`
-`screencast`
+
+https://github.com/user-attachments/assets/af306378-b5df-4d0f-85f1-d14467c81e7c
+
+
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > `Difficulté dans le parcours : Bouton ajouter toujours en bas de page. Seulement le + est cliquable. Pour donner un nom au document il faut cliquer sur les métadonnées. Il n'y a pas de bouton de validation de création. Il faut cliquer sur le logo pour retourner à l'accueil.`
 2. `open_document`
-`screencast`
+
+https://github.com/user-attachments/assets/fd9a62be-d27e-4396-8361-21e8c4983239
+
+
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > `Difficulté dans le parcours : Il faut cliquer sur l'icone pour ouvrir le document, les autres zones ne marchent pas. Ouvrir un document dans la vision graph demande un clic de précision sur le nom du document.`
 3. `edit_content`
 `screencast`
 
