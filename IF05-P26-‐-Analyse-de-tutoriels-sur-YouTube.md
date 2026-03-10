@@ -32,5 +32,6 @@ https://github.com/user-attachments/assets/5ee0ac7b-c32b-4fa4-bc78-1e34a6237e02
 
 - Ajout d'un bouton/option pour ajouter une vidéo.
 - Ajout d'un bouton/option pour faciliter le séquençage d'une vidéo.
+- Ajout d'une identification pour les vidéos dans les commentaires (Objectif : commenter plusieurs vidéos présentent sur une page).
 
 
