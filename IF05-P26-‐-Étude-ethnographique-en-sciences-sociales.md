@@ -102,8 +102,7 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
 13. `set licence`
 
-  > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  https://github.com/user-attachments/assets/5c45c19c-7ba2-4872-a437-88dfaa0a3324
 
 14. `set type`
 
@@ -121,6 +120,9 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
 1. Ajouter un audio 
 2. Ajouter plus de une photo 
+
+
+
 
 
 
