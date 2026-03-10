@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
 5. **Lier un autre document** (`link_document.feature`)
 
-  `screencast`
+https://github.com/user-attachments/assets/7f7a88c9-d22a-4198-9d27-5c672905f041
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
