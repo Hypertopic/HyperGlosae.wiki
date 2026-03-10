@@ -37,8 +37,7 @@ https://github.com/user-attachments/assets/ebd7e82b-6fe2-4c8b-a5ed-6ddd7579f060
 
 3. `open_document`
 
-  > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+ 
 
 4. `Modification des métadonnées`
 
