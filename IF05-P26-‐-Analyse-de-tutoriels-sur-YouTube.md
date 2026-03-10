@@ -18,6 +18,9 @@ __Équipe fonctionnelle (*feature team*)__ :
   
 https://github.com/user-attachments/assets/9b9395ce-45ac-4533-b879-366880e6af44
 
+  > [!IMPORTANT] 
+  > `Difficulté dans l'ajout d'une vidéo.`
+
 2. `Création d'un glose et fragmentation de la vidéo avec un commentaire`
 
 https://github.com/user-attachments/assets/5ee0ac7b-c32b-4fa4-bc78-1e34a6237e02
@@ -25,7 +28,9 @@ https://github.com/user-attachments/assets/5ee0ac7b-c32b-4fa4-bc78-1e34a6237e02
   > [!IMPORTANT] 
   > `Difficulté dans le séquençage de la vidéo.`
 
+## Points d'améliorations
 
-
+- Ajout d'un bouton/option pour ajouter une vidéo.
+- Ajout d'un bouton/option pour faciliter le séquençage d'une vidéo.
 
 
