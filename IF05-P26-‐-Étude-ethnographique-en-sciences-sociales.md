@@ -117,8 +117,10 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
 
 
+## Possible améliorations à discuter avec le professionnel 
 
-
+1. Ajouter un audio 
+2. Ajouter plus de une photo 
 
 
 
