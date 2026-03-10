@@ -59,9 +59,9 @@ https://github.com/user-attachments/assets/bbcb2db4-0991-47f9-995f-157d221f6b48
   > [!IMPORTANT] 
   > Difficulté à trouver l'option pour valider les modifications.
 
-7. **Action** (`feature`)
+7. **Supprimer une référence** (`feature`)
 
-  `screencast`
+https://github.com/user-attachments/assets/921c6330-e2ba-49cb-83c4-a52a76cbe353
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
