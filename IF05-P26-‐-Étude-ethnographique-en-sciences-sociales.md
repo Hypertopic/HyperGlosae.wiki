@@ -58,7 +58,10 @@ https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-9. `comment_fragment`
+9. `Lier à un autre document `
+https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
+
+10. `comment_fragment`
 `screencast`
 
   > [!IMPORTANT] 
@@ -67,18 +70,22 @@ https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
 
 
 
-10. `bookmark`
+11. `bookmark`
   `screencast`
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-11. `invite editor`
+12. `invite editor`
+
 
 
 
   > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
+  > `Difficulté dans le parcour
+
+
+s`
 
 
 
