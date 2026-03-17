@@ -35,11 +35,11 @@ __Équipe fonctionnelle (*feature team*)__ :
 18. Editer le contenu 
 
 
-Parcours utilisateurs typique : 
+## Parcours utilisateurs typique : 
 
 VIDEO A METTRE LA 
 
-Détails des fonctionnalités en vidéo  :
+## Détails des fonctionnalités en vidéo  :
 
 1. __Nom de la fonctionnalité `create_document`__ - **Création d'un document**
 
