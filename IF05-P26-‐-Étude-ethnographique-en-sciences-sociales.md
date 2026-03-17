@@ -43,7 +43,7 @@ VIDEO A METTRE LA
 
 1. __Nom de la fonctionnalité `create_document`__ - **Création d'un document**
 
-A votre arrivée sur Hyperglosae, il est possible de créer un nouveau document, la vidéo ci-dessous présente comment réaliser l'action.
+A votre arrivée sur Hyperglosae, il est possible de créer un nouveau document et d’ajouter du contenu. Il est également possible d’éditer les métadonnées. 
 
 https://github.com/user-attachments/assets/99a5a6b8-4966-4d07-9540-e11a603a981b
 
