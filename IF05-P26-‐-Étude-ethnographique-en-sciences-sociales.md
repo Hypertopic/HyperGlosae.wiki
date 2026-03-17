@@ -225,7 +225,7 @@ Proposer de re faire un découpage comme pour les métadonnées car c'est trop o
 
 ## Possible améliorations à discuter avec le professionnel 
 
-1. Rendre possible l'ajout d'audio 
+1. Retranscrire et numérotés automatiquement les audios  
 2. Pouvoir ajouter plus de une photo 
 
 
