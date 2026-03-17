@@ -198,7 +198,7 @@ https://github.com/user-attachments/assets/72451fcd-face-4e2b-bb7a-730290c38775
 
  > Amélioration à faire : Rendre les sessions utilisateurs plus longue.
 
-**3. Bouton pour la création d'un document à partir de rien ** 
+**3. Bouton pour la création d'un document à partir de rien** 
 
 Actuellement lorsque on appuient sur la box crée un nouveau document il faut cliquer exactement sur la flèche sinon cela ne fonctionne pas.
 
@@ -207,19 +207,19 @@ https://github.com/user-attachments/assets/13c79706-e168-4c28-8e5e-76eb7505a322
  > Amélioration à faire : Rendre tout la case cliquable.
 
 
-**4.Bouton label/ type ** 
+**4.Bouton label/ type** 
 Il a actuellement deux noms. 
 Son icone ne correspond pas bien à son action. 
 
  
 
-**5. Découper un document ** 
+**5. Découper un document** 
 
 Actuellement, le découpage numérote des passages vide.
 Proposer de re faire un découpage comme pour les métadonnées car c'est trop oubliés par les étudiants. 
 
 
-**6. Commenter un fragment ** 
+**6. Commenter un fragment** 
 Il faut avoir un focus sur le document qu'on documente et ouvrir le document d'équitetage sinon ca ne marche pas.
 
 
