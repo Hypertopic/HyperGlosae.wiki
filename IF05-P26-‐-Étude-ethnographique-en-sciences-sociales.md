@@ -213,14 +213,14 @@ Son icone ne correspond pas bien à son action.
 
  
 
-**4. Découper un document ** 
+**5. Découper un document ** 
 
 Actuellement, le découpage numérote des passages vide.
 Proposer de re faire un découpage comme pour les métadonnées car c'est trop oubliés par les étudiants. 
 
- > Amélioration à faire : 
 
-
+**6. Commenter un fragment ** 
+Il faut avoir un focus sur le document qu'on documente et ouvrir le document d'équitetage sinon ca ne marche pas.
 
 
 ## Possible améliorations à discuter avec le professionnel 
