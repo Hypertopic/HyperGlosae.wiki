@@ -37,7 +37,10 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateurs typique : 
 
-VIDEO A METTRE LA 
+Voici le parcours utilisateur basique présenté : 
+
+https://github.com/user-attachments/assets/34980335-57ae-4a45-bf12-5a5ba90be529
+
 
 ## Détails des fonctionnalités en vidéo  :
 
@@ -145,6 +148,8 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
 1. Ajouter un audio 
 2. Ajouter plus de une photo 
+
+
 
 
 
