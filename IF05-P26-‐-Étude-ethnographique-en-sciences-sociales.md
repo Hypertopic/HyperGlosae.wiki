@@ -90,6 +90,8 @@ https://github.com/user-attachments/assets/ebd7e82b-6fe2-4c8b-a5ed-6ddd7579f060
 
 
 3. **Nom de la fonctionnalité : `open_document` - Ouvrir un document** 
+
+Il est possible d'ouvrir un document en cliquant dessus dans l’onglet “Mes documents”, soit au format de liste, soit au format d’un graphe.
  
 
 https://github.com/user-attachments/assets/9631a864-64d3-4c36-8516-849d6d442aab
