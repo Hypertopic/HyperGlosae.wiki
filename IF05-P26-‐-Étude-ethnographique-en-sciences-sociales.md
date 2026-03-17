@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/34980335-57ae-4a45-bf12-5a5ba90be529
 
 1. __Nom de la fonctionnalité `create_document`__ - **Création d'un document**
 
-A votre arrivée sur Hyperglosae, il est possible de créer un nouveau document et d’ajouter du contenu. Il est également possible d’éditer les métadonnées. 
+A votre arrivée sur Hyperglosae, il est possible de créer un nouveau document et d’ajouter du contenu. 
 
 https://github.com/user-attachments/assets/99a5a6b8-4966-4d07-9540-e11a603a981b
 
@@ -69,7 +69,7 @@ https://github.com/user-attachments/assets/9631a864-64d3-4c36-8516-849d6d442aab
 
 4. **Nom de la fonctionnalité : `edit metadata`- Editer la métadata** 
 
-Cela permet de préciser les documents en renseignant l’auteur, le titre du document, ou encore une date (liste non-exhaustive), pour faciliter  
+Cela permet de préciser les documents en renseignant l’auteur, le titre du document, ou encore une date (liste non-exhaustive)
 
 https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
 
@@ -94,6 +94,8 @@ https://github.com/user-attachments/assets/a2d89ee7-ac38-4c12-a2a9-907eafe62e7d
 
 8. **Nom de la fonctionnalité :  `edit_passage`**
 
+Permet de redéfinir les bornes d’un segment : modifier la position des numéros.
+
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
@@ -105,6 +107,7 @@ Cette fonctionnalité permet de lier un document à son parent permettant de rep
 https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
 
 10.  **Nom de la fonctionnalité : `comment_fragment`**
+
 
 
 https://github.com/user-attachments/assets/0396154e-9701-4d58-9db1-5eaf5800c5c0
