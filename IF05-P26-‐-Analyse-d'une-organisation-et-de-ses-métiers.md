@@ -22,14 +22,21 @@ https://github.com/user-attachments/assets/48d2e95c-af85-4e0a-bdef-c65bdcddea6a
   > [!IMPORTANT] 
   > `Difficulté dans le parcours:`
 
-2. **Ouvrir le document** (`open_document.feature`)
+2. **Edit metadata** (`[edit_metadata.feature]`)
+
+https://github.com/user-attachments/assets/bbcb2db4-0991-47f9-995f-157d221f6b48
+
+  > [!IMPORTANT] 
+  > Difficulté à trouver l'option pour valider les modifications.
+
+3. **Ouvrir le document** (`open_document.feature`)
 
 https://github.com/user-attachments/assets/72ffd106-c43a-416b-82a3-c6b8491f82d8
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-3. **Rédiger un contenu** (`edit_content.feature`)
+4. **Rédiger un contenu** (`edit_content.feature`)
 
 https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
@@ -38,7 +45,7 @@ https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
 Ticket : bug.
 
-4. **Etiqueter le texte** (`comment_fragment.feature`)
+5. **Etiqueter le texte** (`comment_fragment.feature`)
 
   https://github.com/user-attachments/assets/b79a1f84-4f74-4137-9acd-ba525e7887e8
 
@@ -47,19 +54,12 @@ Ticket : bug.
   Il faut fragmenter le texte original ET le commentaire.
 
 
-5. **Lier un autre document** (`link_document.feature`)
+6. **Lier un autre document** (`link_document.feature`)
 
 https://github.com/user-attachments/assets/c4b9ae0f-119c-4d32-89f8-19349099e225
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
-
-6. **Edit metadata** (`[edit_metadata.feature]`)
-
-https://github.com/user-attachments/assets/bbcb2db4-0991-47f9-995f-157d221f6b48
-
-  > [!IMPORTANT] 
-  > Difficulté à trouver l'option pour valider les modifications.
 
 7. **Supprimer une référence** (`delete_reference.feature`)
 
