@@ -134,7 +134,7 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
 ## Point de Blocage : 
 
-1. Faciliter l'ajout de photo 
+**1. Faciliter l'ajout de photo** 
 
  https://github.com/user-attachments/assets/dacf8885-c734-4747-bbd5-8dd0049616bb
  > Amélioration à faire : Il serait important de rendre le bouton d'ajout de photo plus simple d'accès, actuellement c'est un défi d'équilibre. 
