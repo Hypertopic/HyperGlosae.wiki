@@ -45,7 +45,18 @@ https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
 Ticket : bug.
 
-5. **Découper en passages numérotés** (`break_into_passages`)
+5. **Ajouter une image** (`[add_picture.feature]`)
+
+https://github.com/user-attachments/assets/59ad363c-c230-4161-956f-f961653a523e
+
+
+  > [!IMPORTANT] 
+  > Difficultés dans le parcours :
+- Il est impossible d'ajouter une image dans un document vide.
+- Selon les dimensions de l'image, l'import peut échouer sans raison explicite.
+- Lorsqu'une image trop lourde est importée, un lien est généré à la place de l'image, sans message d'erreur pour prévenir l'utilisateur.
+
+6. **Découper en passages numérotés** (`break_into_passages`)
 
 https://github.com/user-attachments/assets/8c00d562-53c1-456f-ad45-2c7dfd8add3b
 
@@ -53,7 +64,7 @@ https://github.com/user-attachments/assets/8c00d562-53c1-456f-ad45-2c7dfd8add3b
   > Difficulté dans le parcours : Une glose n'est pas automatiquement découpée comme le texte original
 
 
-6. **Etiqueter le texte** (`comment_fragment.feature`)
+7. **Etiqueter le texte** (`comment_fragment.feature`)
 
   https://github.com/user-attachments/assets/b79a1f84-4f74-4137-9acd-ba525e7887e8
 
@@ -62,14 +73,14 @@ https://github.com/user-attachments/assets/8c00d562-53c1-456f-ad45-2c7dfd8add3b
   Il faut fragmenter le texte original ET le commentaire.
 
 
-7. **Lier un autre document** (`link_document.feature`)
+8. **Lier un autre document** (`link_document.feature`)
 
 https://github.com/user-attachments/assets/c4b9ae0f-119c-4d32-89f8-19349099e225
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-8. **Supprimer une référence** (`delete_reference.feature`)
+9. **Supprimer une référence** (`delete_reference.feature`)
 
 https://github.com/user-attachments/assets/921c6330-e2ba-49cb-83c4-a52a76cbe353
 
