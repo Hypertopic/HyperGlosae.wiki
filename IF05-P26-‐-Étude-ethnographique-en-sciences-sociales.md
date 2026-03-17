@@ -13,14 +13,34 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateur (*user journey*)
 
-Déroulé du parcours:
-1. Créer un document
-2. Ajouter les métadonnées
-3. Le relier à un document existant (si souhaité)
-4. Choisir le document dit "de focus"
+### Déroulé du parcours:
+
+1. Création de la retranscription d’un entretien 
+2. Créer un document à partir de rien 
+3. Assigner un type au document (Entretien)
+4. Editer les métadonnée
+5. Editer le contenu
+6. Découper en paysage numérotés 
+7. Se focaliser sur la glose  
+8. Crée l’étiquetage de l’entretien 
+9. Créer un document à partir d’une glose
+10. Assigner un type au document (Analyse)
+11. Editer les métadonnée 
+12. Découper le passage numérotés
+13. Commenter un fragment 
+14. Créé le rapport 
+15. Créer un document à partir d’une glose
+16. Assigner un type au document (Rapport)
+17. Editer les métadonnée 
+18. Editer le contenu 
 
 
-Réalisation:
+Parcours utilisateurs typique : 
+
+VIDEO A METTRE LA 
+
+Détails des fonctionnalités en vidéo  :
+
 1. __Nom de la fonctionnalité `create_document`__ - **Création d'un document**
 
 A votre arrivée sur Hyperglosae, il est possible de créer un nouveau document, la vidéo ci-dessous présente comment réaliser l'action.
@@ -109,6 +129,16 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
+## Point de Blocage : 
+
+1. Faciliter l'ajout de vidéo 
+ > Amélioration à faire : 
+2. 
+ > Amélioration à faire : 
+3. 
+ > Amélioration à faire : 
+4. 
+ > Amélioration à faire : 
 
 
 ## Possible améliorations à discuter avec le professionnel 
