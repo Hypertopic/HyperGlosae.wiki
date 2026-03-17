@@ -54,6 +54,7 @@ https://github.com/user-attachments/assets/99a5a6b8-4966-4d07-9540-e11a603a981b
 
 2. **Nom de la fonctionnalité : `Focus on the document` - Se concentrer sur un document**  
 
+L’option “Focus on this document” permet de se concentrer sur un document en affichant une page dédiée avec son contexte et les commentaires associés.
 
 https://github.com/user-attachments/assets/ebd7e82b-6fe2-4c8b-a5ed-6ddd7579f060
 
@@ -68,22 +69,26 @@ https://github.com/user-attachments/assets/9631a864-64d3-4c36-8516-849d6d442aab
 
 4. **Nom de la fonctionnalité : `edit metadata`- Editer la métadata** 
 
+Cela permet de préciser les documents en renseignant l’auteur, le titre du document, ou encore une date (liste non-exhaustive), pour faciliter  
 
 https://github.com/user-attachments/assets/69726153-2b59-4e93-8852-ecbbbc701e3f
 
 5. **Nom de la fonctionnalité :  `edit_content`**
 
+Voici comment modifier le contenu d’un document 
 https://github.com/user-attachments/assets/5be38be4-fb04-41b9-b8ba-323bb88ec83f
 
 
 6.  **Nom de la fonctionnalité : `add_picture`**
 
-Cette fonctionnalité nous permet d'ajouter une photo.
+Cette fonctionnalité nous permet d'ajouter une image à un document
 
 https://github.com/user-attachments/assets/dacf8885-c734-4747-bbd5-8dd0049616bb
 
 
 7.  **Nom de la fonctionnalité : `break_into_passages`**
+
+Cette fonctionnalité permet de découper un document ligne par ligne afin de le commenter de manière plus précise.
 
 https://github.com/user-attachments/assets/a2d89ee7-ac38-4c12-a2a9-907eafe62e7d
 
@@ -95,9 +100,12 @@ https://github.com/user-attachments/assets/a2d89ee7-ac38-4c12-a2a9-907eafe62e7d
 
 9. **Nom de la fonctionnalité :  `link document`**
 
+Cette fonctionnalité permet de lier un document à son parent permettant de représenter une chaîne d’idées et de commenter des documents.
+
 https://github.com/user-attachments/assets/cf8ab674-8057-4115-aa18-d4d9699f3e50
 
 10.  **Nom de la fonctionnalité : `comment_fragment`**
+
 
 https://github.com/user-attachments/assets/0396154e-9701-4d58-9db1-5eaf5800c5c0
 
