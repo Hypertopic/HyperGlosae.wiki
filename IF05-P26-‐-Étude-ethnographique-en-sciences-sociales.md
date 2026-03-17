@@ -207,8 +207,20 @@ https://github.com/user-attachments/assets/13c79706-e168-4c28-8e5e-76eb7505a322
  > Amélioration à faire : Rendre tout la case cliquable.
 
 
-**4.** 
+**4.Bouton label/ type ** 
+Il a actuellement deux noms. 
+Son icone ne correspond pas bien à son action. 
+
+ 
+
+**4. Découper un document ** 
+
+Actuellement, le découpage numérote des passages vide.
+Proposer de re faire un découpage comme pour les métadonnées car c'est trop oubliés par les étudiants. 
+
  > Amélioration à faire : 
+
+
 
 
 ## Possible améliorations à discuter avec le professionnel 
