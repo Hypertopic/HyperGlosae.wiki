@@ -198,9 +198,16 @@ https://github.com/user-attachments/assets/72451fcd-face-4e2b-bb7a-730290c38775
 
  > Amélioration à faire : Rendre les sessions utilisateurs plus longue.
 
-3. 
- > Amélioration à faire : 
-4. 
+**3. Bouton pour la création d'un document à partir de rien ** 
+
+Actuellement lorsque on appuient sur la box crée un nouveau document il faut cliquer exactement sur la flèche sinon cela ne fonctionne pas.
+
+https://github.com/user-attachments/assets/13c79706-e168-4c28-8e5e-76eb7505a322
+
+ > Amélioration à faire : Rendre tout la case cliquable.
+
+
+**4.** 
  > Amélioration à faire : 
 
 
