@@ -152,7 +152,7 @@ https://github.com/user-attachments/assets/9be06f04-013a-4413-a232-c8cdb664d3d2
 
 12.  **Nom de la fonctionnalité : `invite editor`**
 
-Il est possible d'ajouter d'autres éditeurs sur le documents.
+Permet d’ajouter un autre utilisateur au projet ou au document afin qu’il puisse consulter, annoter ou modifier.
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
@@ -165,10 +165,14 @@ https://github.com/user-attachments/assets/5bf44bb9-9d11-4ddb-a783-7a8716e06706
 
 13.  **Nom de la fonctionnalité : `set licence`**
 
+Permet de définir la licence du contenu (par exemple Creative Commons, MIT, etc.), ce qui précise les conditions d’utilisation, de partage ou de modification.
+
   https://github.com/user-attachments/assets/5c45c19c-7ba2-4872-a437-88dfaa0a3324
 
 
 14.  **Nom de la fonctionnalité :  `show fragment`**
+
+Affiche un fragment spécifique du document avec son contexte et ses métadonnées (annotations, commentaires, type, etc.).
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
