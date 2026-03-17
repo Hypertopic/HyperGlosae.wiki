@@ -188,7 +188,7 @@ Actuellement ajouter une nouvelle photo est un réel jeu d'équilibre qui peut �
 
 https://github.com/user-attachments/assets/dacf8885-c734-4747-bbd5-8dd0049616bb 
 
-Amélioration à faire : Il serait important de rendre le bouton d'ajout de photo plus simple d'accès.
+ > Amélioration à faire :  Il serait important de rendre le bouton d'ajout de photo plus simple d'accès.
 
 **2. Rendre les sessions utilisateur plus longue**
 
@@ -196,7 +196,7 @@ Actuellement, les utilisateurs sont trop rapidement déconnectées ce qui peut �
 
 https://github.com/user-attachments/assets/72451fcd-face-4e2b-bb7a-730290c38775 
 
-Amélioration à faire : Rendre les sessions utilisateurs plus longue.
+ > Amélioration à faire : Rendre les sessions utilisateurs plus longue.
 
 3. 
  > Amélioration à faire : 
