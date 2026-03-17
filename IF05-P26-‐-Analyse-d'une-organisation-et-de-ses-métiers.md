@@ -45,7 +45,15 @@ https://github.com/user-attachments/assets/959f446b-07b9-4db6-81e5-012a3a4eaaf3
 
 Ticket : bug.
 
-5. **Etiqueter le texte** (`comment_fragment.feature`)
+5. **Découper en passages numérotés** (`break_into_passages`)
+
+https://github.com/user-attachments/assets/8c00d562-53c1-456f-ad45-2c7dfd8add3b
+
+  > [!IMPORTANT] 
+  > Difficulté dans le parcours : Une glose n'est pas automatiquement découpée comme le texte original
+
+
+6. **Etiqueter le texte** (`comment_fragment.feature`)
 
   https://github.com/user-attachments/assets/b79a1f84-4f74-4137-9acd-ba525e7887e8
 
@@ -54,14 +62,14 @@ Ticket : bug.
   Il faut fragmenter le texte original ET le commentaire.
 
 
-6. **Lier un autre document** (`link_document.feature`)
+7. **Lier un autre document** (`link_document.feature`)
 
 https://github.com/user-attachments/assets/c4b9ae0f-119c-4d32-89f8-19349099e225
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
-7. **Supprimer une référence** (`delete_reference.feature`)
+8. **Supprimer une référence** (`delete_reference.feature`)
 
 https://github.com/user-attachments/assets/921c6330-e2ba-49cb-83c4-a52a76cbe353
 
