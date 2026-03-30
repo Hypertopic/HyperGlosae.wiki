@@ -11,7 +11,23 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Flavien VIDAL (@Flavien-Vidal)`
 - `Florian PANCHOT (@panchotf)`
 
-## Parcours utilisateur (*user journey*)
+## Parcours utilisateur (*user journey*) - Par besoin
+### 1. Création d'une version originale
+
+https://github.com/user-attachments/assets/86fbf019-6e0a-4c2b-9f8e-e7d6c327fa0e
+
+### 2. Création d'une traduction
+
+
+https://github.com/user-attachments/assets/b9c80e79-236a-4096-a1cd-025cbf33bc57
+
+
+### 3. Consultation d'un texte traduit
+
+https://github.com/user-attachments/assets/c4c65d4e-2d95-4fad-acf9-2847ff4073a4
+
+
+## Parcours utilisateur (*user journey*) - Par fonctionnalité
 
 1. `create_document`
 
