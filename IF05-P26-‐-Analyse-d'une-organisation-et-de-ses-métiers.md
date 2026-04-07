@@ -14,6 +14,9 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateur (*user journey*)
 
+<img width="3878" height="2952" alt="image" src="https://github.com/user-attachments/assets/fd70ec66-b505-4b6e-9f53-bd9b10f7c94d" />
+
+## Fonctionnalités
 
 1. **Créer un document** (`create_document.feature`)
 
