@@ -14,7 +14,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Parcours utilisateur (*user journey*)
 
-<img width="3878" height="2952" alt="image" src="https://github.com/user-attachments/assets/fd70ec66-b505-4b6e-9f53-bd9b10f7c94d" />
+https://github.com/user-attachments/assets/b9760dc6-a77b-40d6-a283-97e7c7636472
 
 ## Fonctionnalités
 
