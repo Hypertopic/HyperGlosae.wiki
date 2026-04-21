@@ -5,7 +5,7 @@ __Partie prenante principale (*main stakeholder*)__ :
 
 __Équipe fonctionnelle (*feature team*)__ : 
 - `Morgane VIALA (@Lysakolie)`
-- `Arthur DE PETIGNY SAINT ROMAIN (@AdePeti)`
+- `Arthur DE PETIGNY SAINT ROMAIN (@ragxorus)`
 - `Gabriel DOSNE (@gd-utt)`
 - `Mathys LEMORT (@Mathys-Lemort)`
 - `Flavien VIDAL (@Flavien-Vidal)`
