@@ -60,17 +60,23 @@ Ainsi, nous proposons de permettre à l’utilisateur de diviser son texte en pa
 
 ## dc_title and dc_isPartOf may include colons (fix-312): 
 
-blabla
+Nous avons commencé à traiter ce ticket en amont du rendez-vous avec la partie prenante. Il s’agit d’un point essentiel pour garantir une véritable liberté d’édition pour tous les utilisateurs. En effet, lever cette contrainte améliore directement la qualité de l’expérience de saisie et permet une utilisation plus naturelle et conforme aux usages réels d’écriture.
 
 *Avant nous*
 
-blabla
+Lorsque l’utilisateur essayait d’utiliser le caractère deux-points (“:”) dans les champs `dc_title` ou `dc_isPartOf`, cela ne fonctionnait pas correctement.
+Dans ce cas , le titre était ignoré ou écrasé, le système revenait à la dernière valeur correctement enregistrée et l’utilisateur avait l’impression que sa modification n’était pas prise en compte.
+Ce comportement limitait la liberté de saisie et pouvait créer de la confusion, notamment lors de la création de titres structurés (ex : chapitres, sous-parties, ouvrages académiques).
+
+
 
 *(vidéo démo)*
 
 *Après nous*
 
-blabla 
+Nous avons corrigé ce comportement afin de permettre l’utilisation du caractère “:” dans les champs `dc_title` et `dc_isPartOf`.
+Désormais, les titres sont correctement enregistrés même avec des deux-points et l’expérience utilisateur est plus fluide et cohérente avec les usages éditoriaux réels.
+Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
 
 *(vidéo démo)*
 
