@@ -42,7 +42,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 
 
-## An option to split the text into passages should be available during glose creation ( fix-355) : 
+## An option to split the text into passages should be available during glose creation (fix-355) : 
 
 Cette fonctionnalité permettrait de créer des gloses divisées en passages dès leur création, ce qui serait particulièrement utile. En effet, de nombreux étudiants oublient actuellement de structurer leur texte en passages distincts. En intégrant cette possibilité dès le départ, on limiterait ces oublis et on rendrait l’expérience utilisateur plus fluide et intuitive. Il s’agit donc d’une fonctionnalité essentielle pour notre partie prenante pour limiter les oublies de ses étudiants.
 
@@ -58,9 +58,21 @@ Ainsi, nous proposons de permettre à l’utilisateur de diviser son texte en pa
 
 *(vidéo démo)*
 
+## dc_title and dc_isPartOf may include colons (fix-312): 
 
+blabla
 
+*Maintenant*
 
+blabla
+
+*(vidéo démo)*
+
+*Ce qu’on propose*
+
+blabla 
+
+*(vidéo démo)*
 
 
 ## Parcours utilisateur (*user journey*)
