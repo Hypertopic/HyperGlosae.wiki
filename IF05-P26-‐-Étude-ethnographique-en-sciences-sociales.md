@@ -44,17 +44,17 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## An option to split the text into passages should be available during glose creation (fix-355) : 
 
-Cette fonctionnalité permettrait de créer des gloses divisées en passages dès leur création, ce qui serait particulièrement utile. En effet, de nombreux étudiants oublient actuellement de structurer leur texte en passages distincts. En intégrant cette possibilité dès le départ, on limiterait ces oublis et on rendrait l’expérience utilisateur plus fluide et intuitive. Il s’agit donc d’une fonctionnalité essentielle pour notre partie prenante pour limiter les oublies de ses étudiants.
+Cette fonctionnalité permettrait de créer des gloses divisées en passages dès leur création, ce qui serait particulièrement utile. En effet, de nombreux étudiants oublient actuellement de structurer leur texte en passages distincts. En intégrant cette possibilité dès le départ, on limiterait ces oublis et on rendrait l’expérience utilisateur plus évidente. Il s’agit donc d’une fonctionnalité essentielle pour notre partie prenante pour limiter les oublies de ses étudiants.
 
-*Maintenant*
+*Avant nous*
 
-Actuellement, il faut d’abord créer une glose puis la diviser en passages. L’expérience est donc longue, et la fonctionnalité n’est pas mise en avant. Elle n’est ni intuitive ni facile à trouver pour un utilisateur novice sur le site.
+Actuellement, il faut d’abord créer une glose puis la diviser en passages. L’expérience est donc longue, et la fonctionnalité n’est pas mise en avant. Elle n’est ni intuitive ni facile à trouver pour un utilisateur novice sur le site. (PLUS DECRIRE CE QUIL SE PASSE)
 
 *(vidéo démo)*
 
-*Ce qu’on propose*
+*Après nous*
 
-Ainsi, nous proposons de permettre à l’utilisateur de diviser son texte en passages dès la création de la glose, en cochant simplement une case clairement mise en avant. Cela permettrait d’éviter les oublis et de simplifier le processus de création.
+Ainsi, nous proposons de permettre à l’utilisateur de diviser son texte en passages dès la création de la glose, en cochant simplement une case clairement mise en avant. Cela permettrait d’éviter les oublis et de simplifier le processus de création. ( PLUS DECRIRE CE QUIL SE PASSE)
 
 *(vidéo démo)*
 
@@ -62,13 +62,13 @@ Ainsi, nous proposons de permettre à l’utilisateur de diviser son texte en pa
 
 blabla
 
-*Maintenant*
+*Avant nous*
 
 blabla
 
 *(vidéo démo)*
 
-*Ce qu’on propose*
+*Après nous*
 
 blabla 
 
