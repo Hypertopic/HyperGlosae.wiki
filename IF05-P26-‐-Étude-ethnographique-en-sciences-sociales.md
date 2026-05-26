@@ -40,6 +40,13 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Emeline NEROT (@bleumms)`
 - `Magdalena KHIAT (@magdalenakhiat)`
 
+
+##An option to split the text into passages should be available during glose creation ( fix-355) : 
+
+Cette fonctionnalité permettrait de créer des gloses divisées en passages dès leur création, ce qui serait particulièrement utile. En effet, de nombreux étudiants oublient actuellement de structurer leur texte en passages distincts. En intégrant cette possibilité dès le départ, on limiterait ces oublis et on rendrait l’expérience utilisateur plus fluide et intuitive. Il s’agit donc d’une fonctionnalité essentielle pour notre partie prenante.
+
+
+
 ## Parcours utilisateur (*user journey*)
 
 ### Déroulé du parcours:
