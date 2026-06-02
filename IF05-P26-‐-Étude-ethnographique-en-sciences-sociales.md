@@ -68,9 +68,8 @@ Lorsque l’utilisateur essayait d’utiliser le caractère deux-points (“:”
 Dans ce cas , le titre était ignoré ou écrasé, le système revenait à la dernière valeur correctement enregistrée et l’utilisateur avait l’impression que sa modification n’était pas prise en compte.
 Ce comportement limitait la liberté de saisie et pouvait créer de la confusion, notamment lors de la création de titres structurés (ex : chapitres, sous-parties, ouvrages académiques).
 
+https://github.com/user-attachments/assets/64804e1a-a1f1-497e-bfd9-6fc5ac58b91b
 
-
-*(vidéo démo)*
 
 *Après nous*
 
