@@ -48,6 +48,18 @@ https://github.com/user-attachments/assets/a9991116-1a1d-49c1-868b-41d81588642f
 
 ### Amélioration de la clarté du lien d'une glose à une autre
 
+Contexte : On souhaite lié une glose à notre glose ouverte. On clique sur le bouton de lien afin d'utiliser un document existant en tant que glose. 
+
+<img width="557" height="541" alt="image" src="https://github.com/user-attachments/assets/3ff250c9-39bd-4bae-8cab-2a614c0b434b" />
+*Capture d'écran initiale*
+
+Problèmes initiaux : On observe que seul le titre de la glose est affichée. De fait, deux gloses ayant le même nom ne peuvent pas être différenciées. 
+
+Solution : On a choisi d'ajouter certaines méta-données de la glose pour les rendre facilement différenciables. On a choisi d'ajouter *isPartOf* (groupe de la glose), *authors* (le/les auteurs) ainsi que *date* (date de création). 
+
+<img width="557" height="831" alt="image" src="https://github.com/user-attachments/assets/0c3164dd-9380-485d-957f-0b011659d504" />
+*Capture d'écran de résultat*
+
 ### Amélioration de la création de passage sur une vidéo
 
 ### Amélioration de la taille de la zone d'édition pour qu'elle s'ajuste à l'espace disponible
