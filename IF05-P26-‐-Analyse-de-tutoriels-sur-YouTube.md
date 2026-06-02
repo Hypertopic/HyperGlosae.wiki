@@ -11,6 +11,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Zheng Qi (@ZHENG-Qi625)`
 - `LI Zhenpeng (@LZPxka⚠️)`  
 
+## Cadrage du projet
 
 ## Parcours utilisateur (*user journey*)
 
@@ -36,4 +37,10 @@ https://github.com/user-attachments/assets/5ee0ac7b-c32b-4fa4-bc78-1e34a6237e02
 - Ajout d'une option pour ouvrir les gloses parentes pour pouvoir rédiger sans faire d'aller-retour. Exemple ci-dessous : 
 
 https://github.com/user-attachments/assets/a9991116-1a1d-49c1-868b-41d81588642f
+
+## Améliorations réalisées 
+
+
+## Rétrospective
+
 
