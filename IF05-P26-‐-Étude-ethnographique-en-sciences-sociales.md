@@ -77,7 +77,10 @@ Nous avons corrigé ce comportement afin de permettre l’utilisation du caract�
 Désormais, les titres sont correctement enregistrés même avec des deux-points et l’expérience utilisateur est plus fluide et cohérente avec les usages éditoriaux réels.
 Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
 
-*(vidéo démo)*
+
+https://github.com/user-attachments/assets/8d7648d2-b8bf-4011-8005-dddc8146bbf1
+
+
 
 
 ## Parcours utilisateur (*user journey*)
