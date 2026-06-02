@@ -13,6 +13,10 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 ## Cadrage du projet
 
+L'objectif du projet est d'améliorer l'expérience d'analyse de vidéo sur Hyperglosae. 
+En discutant avec notre partie prenante, nous avons remarqué qu'elle n'analysait pas réellement la vidéo en elle-même mais plutôt ses commentaires. En apprenant cela, nous avons pris en compte certaines de ces idées mais nous sommes restés dans le cadre de l'analyse vidéo.
+
+
 ## Parcours utilisateur (*user journey*)
 
 1. `Création d'un document et ajout d'une vidéo`
