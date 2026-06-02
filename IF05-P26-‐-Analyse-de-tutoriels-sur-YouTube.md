@@ -44,6 +44,15 @@ https://github.com/user-attachments/assets/a9991116-1a1d-49c1-868b-41d81588642f
 
 ## Améliorations réalisées 
 
+# Amélioration de l'insertion d'une vidéo
+
+# Amélioration de la clarté du lien d'une glose à une autre
+
+# Amélioration de la création de passage sur une vidéo
+
+# Amélioration de la taille de la zone d'édition pour qu'elle s'ajuste à l'espace disponible
+
+# Récupération des méta-données d'une vidéo YouTube
 
 ## Rétrospective
 
