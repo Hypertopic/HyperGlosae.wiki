@@ -78,7 +78,9 @@ Désormais, les titres sont correctement enregistrés même avec des deux-points
 Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
 
 
-https://github.com/user-attachments/assets/8d7648d2-b8bf-4011-8005-dddc8146bbf1
+
+https://github.com/user-attachments/assets/c9387181-09ec-4b20-9e3e-57b805f1b214
+
 
 
 
