@@ -6,7 +6,7 @@ Margaux Cœuret (@Mcoeuret)
 __Équipe fonctionnelle (*feature team*)__ : 
 - Lakhdar Berache (@aminssutt)
 - Corentin Chartier (@CocoChart)
-- Vanelle Fotso (@)
+- Vanelle Fotso (@vanellefotso21-crypto)
 - Othmane Houasli (@othmaneutt)
 - Samella Leukouo (@Samellaperes)
 - Enguerrand Lucat (@Engu-s)
