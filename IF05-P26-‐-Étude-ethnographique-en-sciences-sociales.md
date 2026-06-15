@@ -130,11 +130,9 @@ https://github.com/user-attachments/assets/a2d89ee7-ac38-4c12-a2a9-907eafe62e7d
 
 8. **Nom de la fonctionnalité :  `edit_passage`**
 
-Permet de redéfinir les bornes d’un segment : modifier la position des numéros.
+Permet d'éditer l'annotation d'un passage
 
-  > [!IMPORTANT] 
-  > `Difficulté dans le parcours`
-
+https://github.com/user-attachments/assets/27c28066-ac82-4374-8317-4033ced20859
 
 9. **Nom de la fonctionnalité :  `link document`**
 
