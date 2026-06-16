@@ -259,3 +259,14 @@ Après :
 
 ## Rétrospective
 <img alt="TimeToMarket" src="https://github.com/user-attachments/assets/eb9f2930-0470-4914-9230-e2bf06bcae61" />
+
+### Ce qu'on observe sur le graphique
+- Une intégration très longue : La phase jaune prend beaucoup de place dans le Time To Market, parfois autant ou plus que le développement lui-même.
+- Un démarrage plus lent : Les premiers tickets (les fixes) ont pris plus de temps à être bouclés que les améliorations développées plus tard dans le projet.
+
+### Nos solutions pour un futur projet (Rétrospective)
+
+Pour corriger ces points, voici ce que nous ferions différemment au niveau de l'organisation :
+- Anticiper la prise en main technique : Les premiers tickets ont été longs car on découvrait l'environnement. La prochaine fois, on ferait une petite démo ou un atelier technique tous ensemble dès le premier jour pour que tout le monde soit efficace plus vite.
+- Contourner le rythme "une fois par semaine" : C'est ce qui allongeait tant la phase d'intégration. Si un point bloquait, on attendait la séance suivante pour le corriger, sans compter le temps perdu pour se "remettre dans le bain". Pour éviter ça, il faudrait faire des revues de code entre les séances (en asynchrone) et laisser des notes claires pour reprendre le travail plus vite.
+- Adopter la bonne organisation dès le début : On a perdu du temps en restant trop longtemps en petits groupes de 3. Vers la fin, on a trouvé notre rythme de croisière avec 2 personnes sur les tests/scénarios et 4 sur le dev. Si c'était à refaire, on mettrait cette répartition en place le plus tôt possible pour éviter les goulots d'étranglement.
