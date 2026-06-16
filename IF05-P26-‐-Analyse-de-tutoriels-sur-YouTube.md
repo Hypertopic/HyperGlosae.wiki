@@ -121,4 +121,8 @@ Cette approche améliore le confort de rédaction, réduit les défilements inut
 
 ## Rétrospective
 
+En analysant le graphique du time to market des différentes améliorations, on remarque que les premiers tickets ont pris plus de temps à être livrés, notamment car nous étions encore en phase de découverte du projet (prise en main du code, compréhension de l’architecture, outils).
 
+Ensuite, le temps de traitement a diminué, car nous étions plus à l’aise et mieux organisés. Cependant, on observe aussi une légère augmentation en fin de projet, liée à la pression de la deadline et à la volonté de terminer plusieurs tickets rapidement.
+
+Si c’était à refaire, nous améliorerions l’organisation dès le début en clarifiant mieux les responsabilités, en découpant davantage les tâches et en capitalisant plus tôt sur les connaissances acquises pour éviter la phase de lenteur initiale.
