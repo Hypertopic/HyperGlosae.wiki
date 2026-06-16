@@ -130,10 +130,13 @@ https://github.com/user-attachments/assets/3622405e-caa3-4e39-917d-86ead62058a4
   > `Difficulté dans le parcours`
   > Pas de difficulté particulières
 12. `open_uri`
-`screencast`
+
+https://github.com/user-attachments/assets/2506e829-487a-4426-8440-dd96e4be2c11
+
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+  > Pas de difficulté particulières
 
 13. `comment_fragment`
 
