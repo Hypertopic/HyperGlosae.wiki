@@ -291,6 +291,7 @@ Ce ticket est une fonctionnalité très attendue par notre partie, car elle perm
 Lorsque l’utilisateur1 était en train de modifier un passage, l’utilisation2, en étant sur le même document n’avait aucune information de cela. Il pouvait ainsi sélectionner le passage et commencer à l’éditer, sans aucune contrainte. Le premier utilisateur finissant d’éditer le passage voyait son texte correctement, cependant, lorsque le 2e utilisateur sortait de l’édition du fragment, cela avait pour conséquence d’écraser la version modifiée du premier utilisateur.
 Cela peut-être à la fois une source de stress, de frustration et d’énervement, ce que l’on souhaite éviter.
 
+https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
 https://github.com/user-attachments/assets/64804e1a-a1f1-497e-bfd9-6fc5ac58b91b 
 
 
