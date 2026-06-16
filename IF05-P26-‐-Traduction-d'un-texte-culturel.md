@@ -157,4 +157,4 @@ https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
 ## Améliorations réalisées
 
 ## Rétrospective
-<img width="2146" height="1247" alt="TimeToMarket" src="https://github.com/user-attachments/assets/eb9f2930-0470-4914-9230-e2bf06bcae61" />
+<img alt="TimeToMarket" src="https://github.com/user-attachments/assets/eb9f2930-0470-4914-9230-e2bf06bcae61" />
