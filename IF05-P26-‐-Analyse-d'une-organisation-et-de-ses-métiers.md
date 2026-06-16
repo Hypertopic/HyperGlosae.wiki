@@ -12,6 +12,31 @@ __Équipe fonctionnelle (*feature team*)__ :
 - Enguerrand Lucat (@Engu-s)
 
 
+## Cadrage du projet : 
+Quelles sont les pratiques ou les responsabilités de la partie prenante qui font qu'elle se sent concernée par l'évolution d'Hyperglosae ? Quelle activité (de la partie prenante ou des personnes dont elle est responsable) est réalisée (ou pourrait être réalisée) avec Hyperglosae ?
+
+## Parcours utilisateur :
+(en distinguant bien – comme certains projets l'ont fait – deux niveaux : le premier, celui  des actions qui ont un sens "métier", et le second correspondant à la simple activation, dans un certain ordre, des fonctionnalités).
+
+
+## Points de friction dans le parcours : 
+(confirmés par la partie prenante lors du premier entretien) et propositions d'amélioration validées (par votre partie prenante et conformes aux critères INVEST).
+
+## Améliorations réalisées : 
+(correction, amélioration ou nouvelle fonctionnalité) : en illustrant bien (avec des screenshots ou des screencasts) la différence entre avant et après avec des exemples de données en lien avec la situation d'usage ; doit être compréhensible par un non-développeur (ce qui ne vous empêche de faire un peu de pédagogie si vous êtes particulièrement fier d'une solution technique).
+
+## Rétrospective : 
+En analysant le graphique du "time to market" des différentes améliorations, identifiez ce que feriez différemment si c'était à refaire (problèmes d'organisation et solutions possibles). Ce sont autant de points d'attention pour vos futurs projets. 
+
+Dans [l'espace de discussion](https://github.com/Hypertopic/HyperGlosae/discussions/categories/show-and-tell) :
+
+## Écrivez un billet 
+dans lequel, en une ou deux phrases, vous référencez votre compte rendu, vous invitez votre partie prenante et les personnes intéressées à le consulter et à laisser un commentaire.
+
+
+
+
+
 ## Parcours utilisateur (*user journey*)
 
 https://github.com/user-attachments/assets/b9760dc6-a77b-40d6-a283-97e7c7636472
