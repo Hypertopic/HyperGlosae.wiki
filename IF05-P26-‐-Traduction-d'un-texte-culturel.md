@@ -260,13 +260,14 @@ Après :
 ## Rétrospective
 <img alt="TimeToMarket" src="https://github.com/user-attachments/assets/eb9f2930-0470-4914-9230-e2bf06bcae61" />
 
-### Ce qu'on observe sur le graphique
-- Une intégration très longue : La phase jaune prend beaucoup de place dans le Time To Market, parfois autant ou plus que le développement lui-même.
-- Un démarrage plus lent : Les premiers tickets (les fixes) ont pris plus de temps à être bouclés que les améliorations développées plus tard dans le projet.
+### Constats visuels
 
-### Nos solutions pour un futur projet (Rétrospective)
+- Un délai d'intégration majeur : La phase d'intégration (en jaune) occupe une proportion très importante du Time To Market, atteignant parfois une durée équivalente à celle du développement lui-même.
+- Un démarrage plus lent : Les premières tâches (les correctifs) ont nécessité un temps de traitement global plus long que les améliorations réalisées en fin de projet.
 
-Pour corriger ces points, voici ce que nous ferions différemment au niveau de l'organisation :
-- Anticiper la prise en main technique : Les premiers tickets ont été longs car on découvrait l'environnement. La prochaine fois, on ferait une petite démo ou un atelier technique tous ensemble dès le premier jour pour que tout le monde soit efficace plus vite.
-- Contourner le rythme "une fois par semaine" : C'est ce qui allongeait tant la phase d'intégration. Si un point bloquait, on attendait la séance suivante pour le corriger, sans compter le temps perdu pour se "remettre dans le bain". Pour éviter ça, il faudrait faire des revues de code entre les séances (en asynchrone) et laisser des notes claires pour reprendre le travail plus vite.
-- Adopter la bonne organisation dès le début : On a perdu du temps en restant trop longtemps en petits groupes de 3. Vers la fin, on a trouvé notre rythme de croisière avec 2 personnes sur les tests/scénarios et 4 sur le dev. Si c'était à refaire, on mettrait cette répartition en place le plus tôt possible pour éviter les goulots d'étranglement.
+### Rétrospective : Axes d'amélioration
+
+Pour optimiser l'organisation d'un futur projet similaire, voici les actions que nous mettrions en place :
+- Anticiper la prise en main technique : La lenteur des premières tâches étant liée à la découverte de l'environnement technique, l'organisation d'une démonstration ou d'un atelier collectif dès le lancement permettrait à l'équipe d'être opérationnelle plus rapidement.
+- Compenser l'espacement des séances de travail : Le format hebdomadaire du projet a allongé les délais d'intégration (attendre une semaine pour corriger une erreur) et généré un temps de "remise en route" à chaque séance. Pour fluidifier le processus, nous instaurerions des revues de code asynchrones entre les cours et une documentation stricte pour reprendre le travail immédiatement.
+- Appliquer la bonne répartition des rôles dès le départ : L'organisation initiale en groupes de trois s'est révélée peu optimale. En fin de projet, nous avons trouvé une dynamique très efficace en divisant l'équipe ainsi : deux personnes sur les tests/scénarios et quatre au développement. Ce modèle serait déployé dès le premier jour pour éviter les goulots d'étranglement.
