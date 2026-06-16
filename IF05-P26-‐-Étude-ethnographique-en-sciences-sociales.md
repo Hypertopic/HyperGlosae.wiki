@@ -251,7 +251,9 @@ https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
 https://github.com/user-attachments/assets/afc4040c-8840-4f2b-bbf1-7f371875c7a9
 
 ### Metadata should be editable in a form rather than in a free text field (improvement-375)
-![alt](url)
+
+https://github.com/user-attachments/assets/5dfa6a0f-7b63-4551-b251-96435102effd
+
 
 
 ### dc_title and dc_isPartOf may include colons (fix-312): 
