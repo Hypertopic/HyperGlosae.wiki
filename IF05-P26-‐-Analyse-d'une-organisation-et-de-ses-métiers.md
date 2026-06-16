@@ -166,11 +166,3 @@ Tout d'abord, nous aurions dû mieux définir la priorisation des tickets au dé
 Cet évènement a donc provoqué un retard sur une multitude d'autres fix et improvement étant restés dans la section "A faire".
 
 Autrement, notre organisation était satisfaisant : Les tâches étaient bien réparties et les avancements de chacuns étaient bien documentés.
-
-Dans [l'espace de discussion](https://github.com/Hypertopic/HyperGlosae/discussions/categories/show-and-tell) :
-
-## Écrivez un billet 
-dans lequel, en une ou deux phrases, vous référencez votre compte rendu, vous invitez votre partie prenante et les personnes intéressées à le consulter et à laisser un commentaire.
-
-
-
