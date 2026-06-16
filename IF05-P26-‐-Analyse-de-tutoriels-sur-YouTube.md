@@ -46,6 +46,33 @@ https://github.com/user-attachments/assets/a9991116-1a1d-49c1-868b-41d81588642f
 
 ### Amélioration de l'insertion d'une vidéo
 
+Contexte : L'ajout d'une vidéo constitue la première étape du parcours utilisateur pour l'analyse d'un tutoriel YouTube. Lors des échanges avec la partie prenante et des tests utilisateurs, nous avons constaté que cette étape était difficile à comprendre et ralentissait la prise en main de l'outil.
+
+Problèmes initiaux : L'insertion d'une vidéo nécessitait l'utilisation d'une syntaxe Markdown spécifique :
+
+```markdown
+![link](YouTubeVideoLink)
+```
+
+Cette syntaxe était peu intuitive et obligeait l'utilisateur à connaître la structure exacte attendue. Les erreurs de saisie étaient fréquentes et représentaient un frein important, notamment pour les utilisateurs non familiers avec Markdown.
+
+Solution : Nous avons simplifié l'insertion des médias en permettant à l'utilisateur de coller directement l'URL de la vidéo dans le document.
+
+Par exemple, l'utilisateur peut désormais saisir uniquement :
+
+```text
+https://www.youtube.com/watch?v=XXXXXXXXXXX
+```
+
+L'application détecte automatiquement le lien YouTube et transforme celui-ci en contenu vidéo intégré, sans manipulation supplémentaire.
+
+Cette amélioration réduit la charge cognitive liée à l'apprentissage de la syntaxe Markdown et fluidifie le parcours de création d'un document.
+
+<img width="678" height="388" alt="image" src="https://github.com/user-attachments/assets/346bf756-0209-4196-9459-a8fc23dfcc79" />
+
+[*Screencast : Simplified.Media.Insertion.mp4*
+](https://github.com/user-attachments/assets/721c318e-860f-45f8-9701-3fe980edb4bc)
+
 ### Amélioration de la clarté du lien d'une glose à une autre
 
 Contexte : On souhaite lié une glose à notre glose ouverte. On clique sur le bouton de lien afin d'utiliser un document existant en tant que glose. 
