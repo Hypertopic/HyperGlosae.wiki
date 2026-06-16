@@ -95,6 +95,17 @@ Solution : On a choisi d'ajouter certaines méta-données de la glose pour les r
 
 ### Amélioration de la taille de la zone d'édition pour qu'elle s'ajuste à l'espace disponible
 
+Contexte : L'analyse d'une vidéo implique la rédaction de commentaires et de gloses parfois longs et détaillés. L'espace disponible pour l'édition joue donc un rôle important dans le confort d'utilisation.
+
+Problèmes initiaux : La zone d'édition possédait une taille fixe qui n'exploitait pas correctement l'espace disponible à l'écran. Selon la taille de la fenêtre ou la disposition des panneaux, l'utilisateur devait fréquemment faire défiler la page, ce qui nuisait à la lisibilité et à la fluidité de rédaction.
+
+Solution : Nous avons mis en place un redimensionnement dynamique de la zone d'édition afin qu'elle s'adapte automatiquement à l'espace disponible. La hauteur du composant est désormais calculée en fonction de la taille de la fenêtre et des éléments d'interface environnants.
+
+Cette approche améliore le confort de rédaction, réduit les défilements inutiles et permet à l'utilisateur de conserver simultanément une vue sur la vidéo, les gloses et la zone de saisie.
+
+[Capture d'écran avant/après à insérer.
+](https://github.com/user-attachments/assets/0b2cca38-8198-46bf-918c-aae6b1ee9a6c)
+
 ### Récupération des méta-données d'une vidéo YouTube
 
 ## Rétrospective
