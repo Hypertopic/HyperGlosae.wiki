@@ -93,6 +93,17 @@ Solution : On a choisi d'ajouter certaines méta-données de la glose pour les r
 
 ### Amélioration de la création de passage sur une vidéo
 
+L'insertion des timecodes se fait via markdown. Cette approche fonctionne bien mais c'est peu intuitif pour les utilisateurs.
+
+Nous avons fait le choix d'ajouter un bouton qui définit la séquence selon la lecture de la vidéo puis on ré appuis une seconde fois pour terminer la séquence.
+
+https://github.com/user-attachments/assets/53bbfec5-7d06-4176-bdd5-14dd1ee7ec91
+
+Nous avons corrigé également un problème que quand il y avait 2 vidéo dans la glose le tous les times code redirigeait à la première vidéo qui s'affichait au lieu de leur vidéo ciblé. 
+
+https://github.com/user-attachments/assets/5a80119a-5ff2-4582-8ca9-131225e79f23
+
+
 ### Amélioration de la taille de la zone d'édition pour qu'elle s'ajuste à l'espace disponible
 
 Contexte : L'analyse d'une vidéo implique la rédaction de commentaires et de gloses parfois longs et détaillés. L'espace disponible pour l'édition joue donc un rôle important dans le confort d'utilisation.
