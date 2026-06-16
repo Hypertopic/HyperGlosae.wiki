@@ -160,9 +160,59 @@ https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
   > `Difficulté dans le parcours`
   > Aucune
 
-## Points de friction dans le parcours
-- Les sauts de ligne sont comptés comme des passages ET c'est impossible de supprimer/ajouter un passage.
-- Clarifier le fonctionnement du passage d'une glose à une autre, l'ouverture d'une glose en marge : mieux distinguer les deux fonctionnalités
+### Points de friction
+#### Points de friction par actions 
+Création d'une version originale : pas de points de friction spécifiques
+
+Création d'une traduction : Le mot adaptation n'est pas très intuitif.
+
+Consultation d'un texte traduit : 
+- La fonctionnalité est peu compréhensible : on doit créer l'adaptation à partir du fichier d'origine en la liant en tant qu'hexaple. 
+- La présentation est un peu brouillon : 
+  - On ne différencie pas bien les deux documents et leurs paragraphes
+  - Déplacer ou replier les traductions pourrait être pratique
+  - Besoin de gagner de la place : la numérotation prend beaucoup de place, besoin de mise en plein écran du texte : la boite à outils à droite devrait pouvoir être rangée.
+
+#### Points de friction divers 
+- Lors de la numérotation les lignes vides sont comptabilisées, ce qui crée des paragraphes vides.
+- Impossibilité de créer ou de supprimer des paragraphes numérotés une fois les passages créés.
+- L'édition des métadonnées n'est pas assez guidée pour un utilisateur non développeur.
+- Lorsqu'on revenait à l'accueil depuis une glose, le titre de l'onglet n'était pas mis à jour.
+- Les gloses de la page d'accueil ne sont ni triables ni filtrables.
+
+### Propositions d'améliorations validées
+#### Corrections
+Le titre de la page doit être mis à jour lorsque l'utilisateur revient à la bibliothèque.
+
+La division en passages numérotés doit préserver les paragraphes Markdown.
+
+Le menu contextuel situé à côté d’un passage pendant son édition doit rester ouvert lorsque la souris n’est pas sur le passage.
+
+#### Améliorations
+Les gloses dans l’hexapla doivent être mieux séparées visuellement.
+
+Créer un document sous forme de glose regroupant plusieurs documents.
+
+Le titre de chaque glose composant un hexapla doit être affiché.
+
+La fusion des documents doit s’effectuer via l’écran de sélection du document.
+
+Les gloses affichées dans la bibliothèque doivent pouvoir être triées selon plusieurs filtres.
+
+Les métadonnées devraient être modifiables via un formulaire plutôt que dans un champ de texte libre.
+
+En mode édition, le formulaire de métadonnées devrait s'ouvrir automatiquement afin d'éviter que des fichiers ne soient filtrés en raison de métadonnées vides.
+
+#### Fonctionnalités 
+L'utilisateur doit pouvoir réduire les éléments superflus sur le côté lorsqu’il se trouve dans une glose.
+
+L’utilisateur doit pouvoir masquer les gloses lorsqu’il se concentre sur une hexapla.
+
+Ajouter des passages lors de l'édition du document.
+
+Supprimer des passages lors de l'édition du document.
+
+La vue en liste des documents devrait permettre le tri et le filtrage.
 
 ## Améliorations réalisées
 
