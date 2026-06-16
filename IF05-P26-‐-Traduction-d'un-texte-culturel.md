@@ -12,6 +12,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 - `Florian PANCHOT (@panchotf)`
 
 ## Cadrage du projet
+La partie prenante travaille dans la traduction de textes culturels. Utilisant actuellement l'outil Traduxio dans son quotidien, il a vu en Hyperglosae le potentiel de remplacer à terme cet outil afin de lui permettre d'accéder à certaines fonctionnalités non disponibles dans Traduxio. 
 
 ## Parcours utilisateur (*user journey*)
 ### Parcours par actions qui ont un sens métier
