@@ -20,6 +20,8 @@ Les activités de Hyperglosae sont très linéaires dans le cadre étudiant. En 
 
 Cependant, un enseignant/chercheur utilisant ce logiciel va solliciter cette technologie de manière bien plus variée. En effet, rien n'empêche à un utilisateur de travailler de manière collaborative, d'avoir plusieurs chaînes de documents selon les choix d'analyses.
 
+Ces comportements imposent donc l'utilisation d'une technologie proposant des fonctionnalités stables en toutes circonstances et anticipant des comportements atypiques.
+
 ## Parcours utilisateur :
 (en distinguant bien – comme certains projets l'ont fait – deux niveaux : le premier, celui  des actions qui ont un sens "métier", et le second correspondant à la simple activation, dans un certain ordre, des fonctionnalités).
 
