@@ -162,6 +162,12 @@ https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
 
 - Page title should be updated when the user goes back to the bookshelf
 https://github.com/Hypertopic/HyperGlosae/issues/174
+Avant : 
+
+Après :
+
+https://github.com/user-attachments/assets/1fe5ea4b-a963-4660-a5e1-21920eccf1d5
+
 
 - Break into numbered passages should preserve Markdown paragraphs
 https://github.com/Hypertopic/HyperGlosae/issues/367
