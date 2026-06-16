@@ -160,7 +160,7 @@ https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
 
 ## Améliorations réalisées
 
-- Page title should be updated when the user goes back to the bookshelf
+- Le titre de la page doit être mis à jour lorsque l'utilisateur revient à la bibliothèque
 https://github.com/Hypertopic/HyperGlosae/issues/174
 Avant : 
 
@@ -169,16 +169,16 @@ Après :
 https://github.com/user-attachments/assets/1fe5ea4b-a963-4660-a5e1-21920eccf1d5
 
 
-- Break into numbered passages should preserve Markdown paragraphs
+- La division en passages numérotés doit préserver les paragraphes Markdown
 https://github.com/Hypertopic/HyperGlosae/issues/367
 
-- Gloses in Hexapla should be better separated visually
+- Les gloses dans l’hexapla doivent être mieux séparées visuellement
 https://github.com/Hypertopic/HyperGlosae/issues/423
 
-- Create a document as a glose of multiple documents
+- Créer un document sous forme de glose regroupant plusieurs documents
 https://github.com/Hypertopic/HyperGlosae/issues/404
 
-- Title of each glose that makes up a hexapla should be displayed
+- Le titre de chaque glose composant un hexapla doit être affiché
 https://github.com/Hypertopic/HyperGlosae/issues/425
 
 ## Rétrospective
