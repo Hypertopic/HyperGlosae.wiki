@@ -26,7 +26,7 @@ Ces comportements imposent donc l'utilisation d'une technologie proposant des fo
 
 https://github.com/user-attachments/assets/b9760dc6-a77b-40d6-a283-97e7c7636472
 
-## Fonctionnalités
+### Fonctionnalités
 
 1. **Créer un document** (`create_document.feature`)
 
@@ -111,7 +111,52 @@ Ensuite, des problèmes plus isolés ont été recensés lors d'un parcours util
 Pour commencer, Hyperglosae ne permettait pas de sélectionner et modifier une glose, évènement assez récurrent lorsque l'on fait des couper-coller. De plus, notre partie prenante s'est alignée derrière un aspect visuel pour lequel bénéficierait la plateforme. Entre autres, lorsqu'un utilisateur edit du texte, il devrait avoir une option plus visible lui permettant de quitter et enregistrer sa glose active.
 
 ## Améliorations réalisées : 
-(correction, amélioration ou nouvelle fonctionnalité) : en illustrant bien (avec des screenshots ou des screencasts) la différence entre avant et après avec des exemples de données en lien avec la situation d'usage ; doit être compréhensible par un non-développeur (ce qui ne vous empêche de faire un peu de pédagogie si vous êtes particulièrement fier d'une solution technique).
+
+### Import des images avec caractères spéciaux
+
+Après le travail sur le [ticket #360](https://github.com/Hypertopic/HyperGlosae/issues/360), les images importées peuvent avoir un "#" dans leur noms. Cela est dû au fait que le logiciel les transforme de la bonne manière pour qu'ils soit possible de créer une référence dans la base de données. 
+
+***Avant***
+
+<img width="561" height="336" alt="image" src="https://github.com/user-attachments/assets/4bfc23fb-56a9-419a-ae20-eecabc46ae02" />
+<img width="557" height="267" alt="image" src="https://github.com/user-attachments/assets/70380903-8b55-4c1a-9761-6ccbc185db22" />
+
+***Après***
+
+https://github.com/user-attachments/assets/8a5dfcb4-fc4e-431e-a07a-37c4c6368a85
+
+### Extensions de fichiers limitées
+
+Nous avons implémenté un filtre dans le sélecteur de fichier qui limite le choix de l'utilisateur aux images. Si toutefois l'utilisateur contourne ce filtre, nous avons également ajouté une vérification dans l'application qui renvoie une erreur si le fichier n'est pas de l'un des formats supportés.
+
+***Avant***
+
+<img width="577" height="339" alt="Image" src="https://github.com/user-attachments/assets/8bd0176d-eb7c-47ff-aeac-98a8855eb092" />
+<img width="574" height="336" alt="Image" src="https://github.com/user-attachments/assets/08faaa78-b5c3-4426-8d5e-9e21e0f4cad9" />
+
+***Après***
+
+Après : https://github.com/user-attachments/assets/e39914ef-e0ed-45ed-8c9c-a656f1471ce5
+
+### Gestion des documents vides
+
+Désormais, lorsqu'un utilisateur enregistre une glose vide, une série de caractères par défaut est saisie automatiquement.
+
+***Avant***
+
+https://github.com/user-attachments/assets/7497fd8a-9b5d-4d8e-8799-3770e54e3f72
+
+***Après***
+
+https://github.com/user-attachments/assets/1884f3c0-d5ee-4540-b5a7-b5aecec88571
+
+### Clarté de la fermeture d'une zone de texte
+
+Nous avons ajouté un bouton de sauvegarde apparaissant sous la zone de texte permettant de quitter le mode édition. Cela simplifie le geste pour les utilisateurs moins expérimentés.
+
+***Nouvelle version***
+
+Après : https://github.com/user-attachments/assets/cea8f950-657f-4cb9-95d2-06888b6a9716
 
 ## Rétrospective : 
 En analysant le graphique du "time to market" des différentes améliorations, identifiez ce que feriez différemment si c'était à refaire (problèmes d'organisation et solutions possibles). Ce sont autant de points d'attention pour vos futurs projets. 
