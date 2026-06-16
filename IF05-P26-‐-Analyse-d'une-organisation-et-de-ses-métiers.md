@@ -16,7 +16,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 Notre partie prenante se sent concernée par l'évolution d'Hyperglosae en raison de ses usages personnels et de ceux observés par les étudiants notamment au sein de l'UE IF14 ainsi que par des enseignants et chercheurs durant leurs usages professionnels.
 
-Les activités de Hyperglosae sont très linéaires dans le cadre étudiant. En effet, dans la grande majorité du temps, l'étudiant crée un glose, la commente, l'analyse avant de concevoir un graph lui correspondant.
+Les activités de Hyperglosae sont très linéaires dans le cadre étudiant. En effet, dans la grande majorité du temps, l'étudiant crée une glose, la commente, l'analyse avant de concevoir un graph lui correspondant.
 
 Cependant, un enseignant/chercheur utilisant ce logiciel va solliciter cette technologie de manière bien plus variée. En effet, rien n'empêche à un utilisateur de travailler de manière collaborative, d'avoir plusieurs chaînes de documents selon les choix d'analyses.
 
@@ -101,7 +101,14 @@ https://github.com/user-attachments/assets/921c6330-e2ba-49cb-83c4-a52a76cbe353
   > `Difficulté dans le parcours`
 
 ## Points de friction dans le parcours : 
-(confirmés par la partie prenante lors du premier entretien) et propositions d'amélioration validées (par votre partie prenante et conformes aux critères INVEST).
+
+Parmi les différentes étapes du parcours, nous avons identifiés plusieurs points de frictions validés par la partie prenante.
+
+Tout d'abord, plusieurs de ces problèmes étaient liés aux images ainsi qu'à leur affichage.
+Le premier identifié était lié à l'utilisation du caractère spécial "#" dans le nom de l'image. Celui-ci empêchait son import correct dans la base de données d'Hyperglosae. Aussi, nous avons observé que le logiciel permettait l'import de fichiers ne correspondant pas à un format d'image acceptable, provoquant des problèmes d'affichages.
+
+Ensuite, des problèmes plus isolés ont été recensés lors d'un parcours utilisateur quelconque.
+Pour commencer, Hyperglosae ne permettait pas de sélectionner et modifier une glose, évènement assez récurrent lorsque l'on fait des couper-coller. De plus, notre partie prenante s'est alignée derrière un aspect visuel pour lequel bénéficierait la plateforme. Entre autres, lorsqu'un utilisateur edit du texte, il devrait avoir une option plus visible lui permettant de quitter et enregistrer sa glose active.
 
 ## Améliorations réalisées : 
 (correction, amélioration ou nouvelle fonctionnalité) : en illustrant bien (avec des screenshots ou des screencasts) la différence entre avant et après avec des exemples de données en lien avec la situation d'usage ; doit être compréhensible par un non-développeur (ce qui ne vous empêche de faire un peu de pédagogie si vous êtes particulièrement fier d'une solution technique).
