@@ -136,7 +136,7 @@ Nous avons implémenté un filtre dans le sélecteur de fichier qui limite le ch
 
 ***Après***
 
-Après : https://github.com/user-attachments/assets/e39914ef-e0ed-45ed-8c9c-a656f1471ce5
+https://github.com/user-attachments/assets/e39914ef-e0ed-45ed-8c9c-a656f1471ce5
 
 ### Gestion des documents vides
 
@@ -156,7 +156,7 @@ Nous avons ajouté un bouton de sauvegarde apparaissant sous la zone de texte pe
 
 ***Nouvelle version***
 
-Après : https://github.com/user-attachments/assets/cea8f950-657f-4cb9-95d2-06888b6a9716
+https://github.com/user-attachments/assets/cea8f950-657f-4cb9-95d2-06888b6a9716
 
 ## Rétrospective : 
 En analysant le graphique du "time to market" des différentes améliorations, identifiez ce que feriez différemment si c'était à refaire (problèmes d'organisation et solutions possibles). Ce sont autant de points d'attention pour vos futurs projets. 
