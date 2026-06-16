@@ -161,6 +161,7 @@ https://github.com/user-attachments/assets/821d7f1a-1973-4422-8470-43062be2fb91
 ## Améliorations réalisées
 
 - Le titre de la page doit être mis à jour lorsque l'utilisateur revient à la bibliothèque
+
 Avant : 
 
 Après :
