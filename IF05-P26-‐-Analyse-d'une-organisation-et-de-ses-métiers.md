@@ -13,6 +13,7 @@ __Équipe fonctionnelle (*feature team*)__ :
 
 
 ## Cadrage du projet : 
+
 Notre partie prenante se sent concernée par l'évolution d'Hyperglosae en raison de ses usages personnels et de ceux observés par les étudiants notamment au sein de l'UE IF14 ainsi que par des enseignants et chercheurs durant leur usage professionnel.
 Entretien --> Annotations --> Analyse --> graph / Hyperglosae n'est pas utilisé de manière linéaire dans le cadre professionnel (quand ça part dans tous les sens hyperglosae sert beaucoup et peut etre utilisé) 
 Les activités de Hyperglosae sont très linéaires dans le cadre étudiant. En effet, dans la grande majorité du temps, l'étudiant crée un glose, qu'il commente, qu'il analyse avant de concevoir un graph correspondant.
