@@ -289,9 +289,6 @@ https://github.com/user-attachments/assets/64804e1a-a1f1-497e-bfd9-6fc5ac58b91b
 *Après nous*
 Nous avons corrigé ce comportement afin de signaler la modification en cours à l’aide d’un icône, d’un message si l’on survole le fragment avec en plus une couleur plus foncée pour intensifier la différence avec le reste du texte. De plus l’utilisateur est bloqué, il ne peut ainsi pas sélectionner et modifier le fragment en cours d’édition. On a donc une solution simple, intuitive et efficace pour limiter cette interaction.
 
-https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
-
-
 
 ### Concurrent editors of the same document should be aware of which blocs has been edited (fix-250): 
 
