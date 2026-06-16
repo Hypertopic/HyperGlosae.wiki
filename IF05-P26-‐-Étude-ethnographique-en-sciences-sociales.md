@@ -292,8 +292,6 @@ Lorsque l’utilisateur1 était en train de modifier un passage, l’utilisation
 Cela peut-être à la fois une source de stress, de frustration et d’énervement, ce que l’on souhaite éviter.
 
 https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
-https://github.com/user-attachments/assets/64804e1a-a1f1-497e-bfd9-6fc5ac58b91b 
-
 
 *Après nous*
 Nous avons corrigé ce comportement afin de signaler la modification en cours à l’aide d’un icône, d’un message si l’on survole le fragment avec en plus une couleur plus foncée pour intensifier la différence avec le reste du texte. De plus l’utilisateur est bloqué, il ne peut ainsi pas sélectionner et modifier le fragment en cours d’édition. On a donc une solution simple, intuitive et efficace pour limiter cette interaction.
