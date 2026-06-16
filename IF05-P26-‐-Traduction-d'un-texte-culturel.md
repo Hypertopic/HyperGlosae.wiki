@@ -170,24 +170,28 @@ https://github.com/user-attachments/assets/1fe5ea4b-a963-4660-a5e1-21920eccf1d5
 
 
 - La division en passages numérotés doit préserver les paragraphes Markdown
+
 Avant : 
 
 Après :
 
 
 - Les gloses dans l’hexapla doivent être mieux séparées visuellement
+
 Avant : 
 
 Après :
 
 
 - Créer un document sous forme de glose regroupant plusieurs documents
+
 Avant : 
 
 Après :
 
 
 - Le titre de chaque glose composant un hexapla doit être affiché
+
 Avant : 
 
 Après :
