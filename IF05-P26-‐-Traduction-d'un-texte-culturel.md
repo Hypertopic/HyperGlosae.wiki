@@ -113,10 +113,14 @@ https://github.com/user-attachments/assets/133496d3-10a2-438b-914d-c563e529d1c7
   > Si on focus le document qui vient de recevoir un nouveau type, le type ne s'affiche pas avant d'avoir rafraîchit la page
 
 10. `set_license`
-`screencast`
+
+https://github.com/user-attachments/assets/6adf7026-1e45-4f5a-94b6-2842942a38af
+
+
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+  >Pas de difficulté particulières
 11. `invite editor`
 `screencast`
 
