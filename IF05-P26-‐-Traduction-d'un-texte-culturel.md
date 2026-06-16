@@ -122,10 +122,13 @@ https://github.com/user-attachments/assets/6adf7026-1e45-4f5a-94b6-2842942a38af
   > `Difficulté dans le parcours`
   >Pas de difficulté particulières
 11. `invite editor`
-`screencast`
+
+https://github.com/user-attachments/assets/3622405e-caa3-4e39-917d-86ead62058a4
+
 
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
+  > Pas de difficulté particulières
 12. `open_uri`
 `screencast`
 
