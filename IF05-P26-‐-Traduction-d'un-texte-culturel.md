@@ -188,6 +188,7 @@ Après :
 Avant : 
 
 Après :
+https://github.com/user-attachments/assets/1f5bde01-9f09-4110-8443-971cd8bd3335
 
 
 - Le titre de chaque glose composant un hexapla doit être affiché
