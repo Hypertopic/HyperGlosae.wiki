@@ -181,6 +181,166 @@ Affiche un fragment spécifique du document avec son contexte et ses métadonné
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
 
+## Points de friction dans le parcours : 
+
+Après présentation à notre partie prenante, nous avons pu établir ses besoins prioritaires en fonction des points de friction rencontrés et identifiés précédemment.
+
+**1. Faciliter l'ajout de photo**
+
+Actuellement, ajouter une nouvelle photo est un réel jeu d'équilibre qui peut être très frustrant pour l'utilisateur.
+
+https://github.com/user-attachments/assets/dacf8885-c734-4747-bbd5-8dd0049616bb 
+
+ > Amélioration à faire :  Il serait important de rendre le bouton d'ajout de photo plus simple d'accès.
+
+
+**2. Rendre les sessions utilisateur plus longue**
+
+Actuellement, les utilisateurs sont trop rapidement déconnectés  (toutes les demi-heures), cela peut être assez gênant lors de session de travail.
+
+https://github.com/user-attachments/assets/72451fcd-face-4e2b-bb7a-730290c38775 
+
+ > Amélioration à faire : Rendre les sessions utilisateurs plus longues.
+
+
+**3. Editer un document avec un collaborateur** 
+
+Actuellement, lors du partage d’un document avec un collaborateur, nous n’avons aucune information de sa présence sur le document, ou de modification qu’il serait en train d’y apporter, ce qui peut amener à l’écrasement du travail de l’un des 2 collaborateurs.
+
+> Amélioration à faire : Mettre un système pour monter lorsqu'un collaborateur est en train d’éditer ou a édité un passage.
+
+
+**4. Rendre les métadonnées éditables sans accéder au code directement** 
+
+Actuellement, lors de l’édition des métadonnées, on doit modifier le code, ce qui est une grande source d’erreur.
+
+> Amélioration à faire : Créer un formulaire pour n’avoir que des champs délimités modifiables
+
+
+**5. Découper un document** 
+
+Actuellement, le découpage numérote des passages vides, et est difficilement accessible depuis l’interface.
+
+ > Amélioration à faire : Proposer de retravailler un découpage similaire à celui des métadonnées, afin de faciliter son utilisation.
+
+
+## Améliorations réalisées
+
+Durant le semestre, nous avons pu réaliser différents tickets afin d’améliorer le site pour notre partie prenante. Voilà ceux retenu et leurs intérêts:
+
+### An option to split the text into passages should be available during glose creation (fix-355) : 
+
+Cette fonctionnalité permettrait de créer des gloses divisées en passages dès leur création, ce qui serait particulièrement utile. En effet, de nombreux étudiants oublient actuellement de structurer leur texte en passages distincts. En intégrant cette possibilité dès le départ, on limiterait ces oublis et on rendrait l’expérience utilisateur plus évidente. Il s’agit donc d’une fonctionnalité essentielle pour notre partie prenante pour limiter les oublies de ses étudiants.
+
+*Avant nous*
+Actuellement, il faut d’abord créer une glose puis la diviser en passages. L’expérience est donc longue, et la fonctionnalité n’est pas mise en avant. Elle n’est ni intuitive ni facile à trouver pour un utilisateur novice sur le site.
+
+https://github.com/user-attachments/assets/5c4a0d16-83d8-4b6a-b58e-d27a6bb84107 
+
+
+*Après nous*
+Ainsi, nous proposons de permettre à l’utilisateur de diviser son texte en passages dès la création de la glose, en cochant simplement une case clairement mise en avant. Cela permettrait d’éviter les oublis et de simplifier le processus de création.
+
+https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
+*Avant nous*
+
+
+*Après nous*
+https://github.com/user-attachments/assets/afc4040c-8840-4f2b-bbf1-7f371875c7a9
+
+### Metadata should be editable in a form rather than in a free text field (improvement-375)
+
+
+*Avant nous*
+
+https://github.com/user-attachments/assets/35f86674-62c6-4ace-8ba4-1799fb883f33
+
+*Après nous*
+
+https://github.com/user-attachments/assets/5dfa6a0f-7b63-4551-b251-96435102effd
+
+
+### dc_title and dc_isPartOf may include colons (fix-312): 
+
+Nous avons commencé à traiter ce ticket en amont du rendez-vous avec la partie prenante. Il s’agit d’un point essentiel pour garantir une véritable liberté d’édition pour tous les utilisateurs. En effet, lever cette contrainte améliore directement la qualité de l’expérience de saisie et permet une utilisation plus naturelle et conforme aux usages réels d’écriture.
+
+*Avant nous*
+Lorsque l’utilisateur essayait d’utiliser le caractère deux-points (“:”) dans les champs `dc_title` ou `dc_isPartOf`, cela ne fonctionnait pas correctement.
+Dans ce cas , le titre était ignoré ou écrasé, le système revenait à la dernière valeur correctement enregistrée et l’utilisateur avait l’impression que sa modification n’était pas prise en compte.
+Ce comportement limitait la liberté de saisie et pouvait créer de la confusion, notamment lors de la création de titres structurés (ex : chapitres, sous-parties, ouvrages académiques).
+
+https://github.com/user-attachments/assets/64804e1a-a1f1-497e-bfd9-6fc5ac58b91b 
+
+
+*Après nous*
+Nous avons corrigé ce comportement afin de permettre l’utilisation du caractère “:” dans les champs `dc_title` et `dc_isPartOf`.
+Désormais, les titres sont correctement enregistrés même avec des deux-points et l’expérience utilisateur est plus fluide et cohérente avec les usages éditoriaux réels.
+Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
+
+https://github.com/user-attachments/assets/c9387181-09ec-4b20-9e3e-57b805f1b214
+
+
+
+### Concurrent editors of the same document should be aware of which blocks are being edited (fix-251): 
+
+Ce ticket est une fonctionnalité très attendue par notre partie, car elle permet de réaliser de l’édition concurrente de manière sécurisée. Le ticket 251 indique lorsqu’un utilisateur est en train d’éditer un segment si l’on a le document ouvert, et bloque le fragment a tout autre utilisateur. Il s’agit d’un point essentiel pour garantir une sécurité dans l’édition, et ne plus craindre de se faire écraser son travail par inadvertance. En effet, mettre cette contrainte et cette indication d’édition en cours améliore directement la qualité de l’expérience de saisie en travaillant sereinement.
+
+*Avant nous*
+Lorsque l’utilisateur1 était en train de modifier un passage, l’utilisation2, en étant sur le même document n’avait aucune information de cela. Il pouvait ainsi sélectionner le passage et commencer à l’éditer, sans aucune contrainte. Le premier utilisateur finissant d’éditer le passage voyait son texte correctement, cependant, lorsque le 2e utilisateur sortait de l’édition du fragment, cela avait pour conséquence d’écraser la version modifiée du premier utilisateur.
+Cela peut-être à la fois une source de stress, de frustration et d’énervement, ce que l’on souhaite éviter.
+
+https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
+
+*Après nous*
+Nous avons corrigé ce comportement afin de signaler la modification en cours à l’aide d’un icône, d’un message si l’on survole le fragment avec en plus une couleur plus foncée pour intensifier la différence avec le reste du texte. De plus l’utilisateur est bloqué, il ne peut ainsi pas sélectionner et modifier le fragment en cours d’édition. On a donc une solution simple, intuitive et efficace pour limiter cette interaction.
+
+
+### Concurrent editors of the same document should be aware of which blocs has been edited (fix-250): 
+
+Ce ticket est une fonctionnalité très attendue par notre partie, car elle permet d’afficher dès que possible la dernière version d’une glose en co-édition. De plus, ajouter cette fonctionnalité améliore la qualité du logiciel car il se conforme à ce qu’on peut trouver sur d’autres sites similaires.
+
+*Avant nous*
+Lorsque l’utilisateur était en train de travailler sur une glose sur laquelle un autre utilisateur était en train de travailler, il se pouvait que son travail se fasse écraser par l’autre utilisateur.
+
+(à modifier) https://github.com/user-attachments/assets/64804e1a-a1f1-497e-bfd9-6fc5ac58b91b 
+
+
+*Après nous*
+(à modifier) Nous avons corrigé ce comportement afin de permettre l’utilisation du caractère “:” dans les champs `dc_title` et `dc_isPartOf`.
+Désormais, les titres sont correctement enregistrés même avec des deux-points et l’expérience utilisateur est plus fluide et cohérente avec les usages éditoriaux réels.
+Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
+
+*(vidéo démo)*
+
+
+
+## Rétrospective
+
+
+En analysant le graphique:
+
+<img width="1083" height="713" alt="Capture d’écran 2026-06-09 191041" src="https://github.com/user-attachments/assets/b59c17c1-a0fa-4fd5-8545-b23f3de72b16" />
+
+
+Les deux premières issues traitées sont de “Good First Issues” : autrement dit, elles sont faciles à aborder pour des débutants. Lors du traitement de ces deux premières issues, le travail était découpé en deux groupes de trois.
+Pour les issues suivantes, à savoir fix-312, improv-250, improv-251 ainsi qu’improv-357, nous avons cette fois-ci travaillé en trois groupes de deux.
+
+L’un des premiers soucis que nous avons rencontré repose essentiellement sur la division du travail. En effet, nous avons découpé la création des tickets pour les différents groupes. Sans vision technique globale sur les tickets que nous allions développer en premier, nous avons difficilement anticipé que les tickets improv-250 ainsi qu’improv-251 reposaient sur la même base technique. Ainsi, l’équipe en charge du développement d’improv-250 a finalement également pris en charge improv-251 car il était en permanence nécessaire de s’attendre les uns, les autres.
+
+Afin de résoudre ce problème, on pourrait prévoir à l’avenir profiter du stand up meeting pour ne pas seulement parler de nos avancées et de nos problèmes mais bel et bien essayer de se ramener à une vision plus globale du projet.
+
+Après avoir essayé de résoudre ce souci en améliorant la communication sur les détails techniques, une nouvelle frustration nous surprend et gâche la fête.
+
+Nous avions découpé les tickets en étapes 
+
+Les tickets 250 et 251 étant similaires, l’implémentation a été faite avant les tests, de sorte à donner une idée du résultat, notamment pour savoir si le “long polling” est implémentable pour les deux tickets.
+Cependant, après avoir fait les tests des deux tickets, ce code s’est révélé non conforme, et a nécessité une refonte. A l’avenir, il faudra bien garder en tête que les tests sont à faire en priorité par rapport à l’implémentation, car ils permettent une implémentation plus guidée et conforme à notre scénario.
+
+penser à mieux découpe
+
+
+
+différentes améliorations, identifiez ce que feriez différemment si c'était à refaire (problèmes d'organisation et solutions possibles). Ce sont autant de points d'attention pour vos futurs projets.
 
 
 
