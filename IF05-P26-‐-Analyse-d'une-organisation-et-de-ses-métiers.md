@@ -159,7 +159,13 @@ Nous avons ajouté un bouton de sauvegarde apparaissant sous la zone de texte pe
 https://github.com/user-attachments/assets/cea8f950-657f-4cb9-95d2-06888b6a9716
 
 ## Rétrospective : 
-En analysant le graphique du "time to market" des différentes améliorations, identifiez ce que feriez différemment si c'était à refaire (problèmes d'organisation et solutions possibles). Ce sont autant de points d'attention pour vos futurs projets. 
+Après avoir analysé le graphique du "time to market" des différentes améliorations, nous avons identifié des points d'attentions qu'il aurait fallu détecter dans le cadre de la conception de tickets respectant la méthode agile. 
+
+Tout d'abord, nous aurions dû mieux définir la priorisation des tickets au début du semestre afin que les premiers tickets traités soient les moins exigeants en terme de difficulté. En effet, sans le savoir, le premier fix pris en charge par la moitié de notre groupe de projet s'est avéré être plus exigeant que la majorité des autres tickets à traiter. Cela a entraîné des blocages dans la chaîne d'avancement des autres tickets, qui ne pouvaient pas être traités tant que le premier n'était pas finalisé. 
+
+Cet évènement a donc provoqué un retard sur une multitude d'autres fix et improvement étant restés dans la section "A faire".
+
+Autrement, notre organisation était satisfaisant : Les tâches étaient bien réparties et les avancements de chacuns étaient bien documentés.
 
 Dans [l'espace de discussion](https://github.com/Hypertopic/HyperGlosae/discussions/categories/show-and-tell) :
 
