@@ -158,6 +158,15 @@ Nous avons ajouté un bouton de sauvegarde apparaissant sous la zone de texte pe
 
 https://github.com/user-attachments/assets/cea8f950-657f-4cb9-95d2-06888b6a9716
 
+### Suppression des doublons dans la liste de documents
+
+Nous avons corrigé la fonction qui récupère les documents afin de filtrer les doublons par identifiant unique. Un document à la fois rédigé et mis en favori par le même utilisateur n'apparaît désormais qu'une seule fois dans la liste.
+
+***Nouvelle version***
+
+https://github.com/user-attachments/assets/0d80037e-f14c-419c-a905-419a874d93e4
+
+
 ## Rétrospective : 
 Après avoir analysé le graphique du "time to market" des différentes améliorations, nous avons identifié des points d'attentions qu'il aurait fallu détecter dans le cadre de la conception de tickets respectant la méthode agile. 
 
