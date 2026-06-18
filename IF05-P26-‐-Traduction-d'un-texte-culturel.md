@@ -182,37 +182,63 @@ Consultation d'un texte traduit :
 
 ### Propositions d'améliorations validées
 #### Corrections
-Le titre de la page doit être mis à jour lorsque l'utilisateur revient à la bibliothèque.
+Le titre de la page doit être mis à jour lorsque l'utilisateur revient à la bibliothèque. (voir [#174](https://github.com/orgs/Hypertopic/projects/70/views/1?pane=issue&itemId=168678981&issue=Hypertopic%7CHyperGlosae%7C174).)
 
-La division en passages numérotés doit préserver les paragraphes Markdown.
+La division en passages numérotés doit préserver les paragraphes Markdown. (voir [#367](https://github.com/Hypertopic/HyperGlosae/issues/367#issue-4126314360).)
 
-Le menu contextuel situé à côté d’un passage pendant son édition doit rester ouvert lorsque la souris n’est pas sur le passage.
+Le menu contextuel situé à côté d’un passage pendant son édition doit rester ouvert lorsque la souris n’est pas sur le passage. (voir [#374](https://github.com/orgs/Hypertopic/projects/70/views/1?pane=issue&itemId=166370439&issue=Hypertopic%7CHyperGlosae%7C374).)
 
 #### Améliorations
 Les gloses dans l’hexapla doivent être mieux séparées visuellement.
 
+<img width="374" height="245" alt="584916351-4534e05d-8a78-4172-ae88-cf13b6a1d90f" src="https://github.com/user-attachments/assets/0ecb9064-2301-4f57-9b36-f9069e3e062c" />
+
 Créer un document sous forme de glose regroupant plusieurs documents.
+
+<img width="374" height="auto" alt="571448366-b859dde5-1a69-453a-bb51-bfaf230e9cf0" src="https://github.com/user-attachments/assets/c0e0a514-7efd-49fe-8166-5150af03b5be" />
+
+<img width="374" height="auto" alt="571448368-8fde2ebd-553d-439c-8189-95a89a6f13e1" src="https://github.com/user-attachments/assets/1f25ca6b-fc98-46c3-b5b5-9b036c720152" />
 
 Le titre de chaque glose composant un hexapla doit être affiché.
 
+<img width="374" height="auto" alt="591087782-d6ea8924-5e35-46ee-8e53-711e111a30b1" src="https://github.com/user-attachments/assets/2e775cfe-6858-45a5-a5a9-2d1abf72f4d5" />
+
 La fusion des documents doit s’effectuer via l’écran de sélection du document.
+
+<img width="374" height="auto" alt="571849791-65682968-d714-48d6-b6f4-2a2b83b27812" src="https://github.com/user-attachments/assets/6c7150be-9729-410e-b136-526c05828cdf" />
 
 Les gloses affichées dans la bibliothèque doivent pouvoir être triées selon plusieurs filtres.
 
+<img width="374" height="auto" alt="571850312-6b7c445e-f93d-4c33-bcbd-637c5b532725" src="https://github.com/user-attachments/assets/5a3f1566-06a9-4dc0-ad82-816523ccf126" />
+
 Les métadonnées devraient être modifiables via un formulaire plutôt que dans un champ de texte libre.
 
+<img width="374" height="auto" alt="564949215-24fb1177-0b8e-407e-b271-c68120bf38c3" src="https://github.com/user-attachments/assets/90d50bb9-d9f8-4949-958f-05b0db480e87" />
+
 En mode édition, le formulaire de métadonnées devrait s'ouvrir automatiquement afin d'éviter que des fichiers ne soient filtrés en raison de métadonnées vides.
+
+<img width="374" height="auto" alt="564950050-ff91f422-4ffc-464e-9e03-fe45a966045d" src="https://github.com/user-attachments/assets/c1969abd-7a52-441a-adcf-2f24d25a72f2" />
 
 #### Fonctionnalités 
 L'utilisateur doit pouvoir réduire les éléments superflus sur le côté lorsqu’il se trouve dans une glose.
 
+<img width="374" height="auto" alt="584915837-445fb58f-1c4c-4885-915d-4f8ac22ec90b" src="https://github.com/user-attachments/assets/c329f2b9-ae8e-4c74-835c-4bf3fd725660" />
+
+<img width="374" height="auto" alt="584915861-fb54e38b-3bcb-493c-92f3-14534b11613b" src="https://github.com/user-attachments/assets/36cc6caa-bc55-4113-ade8-fe0d9e6b598d" />
+
 L’utilisateur doit pouvoir masquer les gloses lorsqu’il se concentre sur une hexapla.
+
+<img width="374" height="auto" alt="584916697-815997ea-0d60-4283-ac23-4362302dcc0c" src="https://github.com/user-attachments/assets/9075efbf-3716-4d65-b006-2efb951743fe" />
 
 Ajouter des passages lors de l'édition du document.
 
+<img width="374" height="auto" alt="564933891-42bb5c11-452a-4c40-b035-0071fe2e2e9b" src="https://github.com/user-attachments/assets/e638c52a-c542-4367-b062-e3dfa13dddca" />
+
 Supprimer des passages lors de l'édition du document.
 
-La vue en liste des documents devrait permettre le tri et le filtrage.
+<img width="374" height="auto" alt="571846788-107ea232-e644-410d-b7ca-8015bd50ee0c" src="https://github.com/user-attachments/assets/777d7238-aaa3-415a-af21-05a5a3b20eda" />
+
+La vue en liste des documents devrait permettre le tri et le filtrage. (voir [#356](https://github.com/orgs/Hypertopic/projects/70/views/1?pane=issue&itemId=170967375&issue=Hypertopic%7CHyperGlosae%7C356).)
 
 ## Améliorations réalisées
 
