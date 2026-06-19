@@ -247,14 +247,17 @@ La vue en liste des documents devrait permettre le tri et le filtrage. (voir [#3
 Avant : Le nom de l'onglet conserve le titre de la dernière glose consultée après un retour à l'accueil.
 
 Après :
+
 https://github.com/user-attachments/assets/1fe5ea4b-a963-4660-a5e1-21920eccf1d5
 
 
 - La division en passages numérotés doit préserver les paragraphes Markdown
 
-Avant : 
+Avant : Lorsqu'une ligne était vide, elle était comptée comme paragraphe. Egalement, quand on faisait un simple retour à la ligne, cette nouvelle ligne était considérée comme un paragraphe. On voulait que le fonctionnement soit comme en Markdown : qu'un saut de ligne crée un nouveau paragraphe.
 
 Après :
+
+https://github.com/user-attachments/assets/2da3ad8a-4c96-420c-87b4-b355084793f2
 
 
 - Les gloses dans l’hexapla doivent être mieux séparées visuellement
