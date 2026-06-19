@@ -247,7 +247,6 @@ La vue en liste des documents devrait permettre le tri et le filtrage. (voir [#3
 Avant : Le nom de l'onglet conserve le titre de la dernière glose consultée après un retour à l'accueil
 
 Après :
-
 https://github.com/user-attachments/assets/1fe5ea4b-a963-4660-a5e1-21920eccf1d5
 
 
@@ -261,8 +260,12 @@ Après :
 - Les gloses dans l’hexapla doivent être mieux séparées visuellement
 
 Avant : 
+<img width="434" height="277" alt="1531_Cypress_s7lXD9YE1J" src="https://github.com/user-attachments/assets/1eb7a0cb-acd1-4ccc-a18f-8991c6f27f78" />
+
 
 Après :
+<img width="431" height="273" alt="1532_Cypress_B7TI3IEwZd" src="https://github.com/user-attachments/assets/1f0a2b6c-98e7-4a71-8243-40789e3dfa99" />
+
 
 
 - Créer un document sous forme de glose regroupant plusieurs documents
@@ -279,7 +282,7 @@ https://github.com/user-attachments/assets/7f383408-b3d9-4392-b162-84f649c96273
 - Le titre de chaque glose composant un hexapla doit être affiché
 
 Avant : 
-<img width="434" height="248" alt="1530_Cypress_sXRhLNqPKb" src="https://github.com/user-attachments/assets/e991ad53-b8d3-42cf-9f27-38b73bb3d19f" />
+<img width="434" height="277" alt="1531_Cypress_s7lXD9YE1J" src="https://github.com/user-attachments/assets/7a73c1f4-aa87-4038-b869-9c53dfdfdaea" />
 
 
 Après :
