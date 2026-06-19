@@ -278,9 +278,13 @@ https://github.com/user-attachments/assets/7f383408-b3d9-4392-b162-84f649c96273
 
 - Le titre de chaque glose composant un hexapla doit être affiché
 
-Avant : Le titre de la glose n'apparaît pas dans l'hexapla
+Avant : 
+<img width="434" height="248" alt="1530_Cypress_sXRhLNqPKb" src="https://github.com/user-attachments/assets/e991ad53-b8d3-42cf-9f27-38b73bb3d19f" />
+
 
 Après :
+<img width="425" height="323" alt="1529_Cypress_D2ylzUZV0K" src="https://github.com/user-attachments/assets/0e6d3dce-6752-4e9c-8e04-bce8b89fb7b7" />
+
 
 
 ## Rétrospective
