@@ -244,7 +244,7 @@ La vue en liste des documents devrait permettre le tri et le filtrage. (voir [#3
 
 - Le titre de la page doit être mis à jour lorsque l'utilisateur revient à la bibliothèque
 
-Avant : 
+Avant : Le nom de l'onglet conserve le titre de la dernière glose consultée après un retour à l'accueil
 
 Après :
 
@@ -267,7 +267,7 @@ Après :
 
 - Créer un document sous forme de glose regroupant plusieurs documents
 
-Avant : 
+Avant : Aucun moyen de le faire directement. Nécessite une liaison manuelle de plusieurs documents un par un
 
 Après :
 
@@ -278,7 +278,7 @@ https://github.com/user-attachments/assets/7f383408-b3d9-4392-b162-84f649c96273
 
 - Le titre de chaque glose composant un hexapla doit être affiché
 
-Avant : 
+Avant : Le titre de la glose n'apparaît pas dans l'hexapla
 
 Après :
 
