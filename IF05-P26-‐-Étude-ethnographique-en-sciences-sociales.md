@@ -233,19 +233,23 @@ Durant le semestre, nous avons pu réaliser différents tickets afin d’amélio
 Cette fonctionnalité permettrait de créer des gloses divisées en passages dès leur création, ce qui serait particulièrement utile. En effet, de nombreux étudiants oublient actuellement de structurer leur texte en passages distincts. En intégrant cette possibilité dès le départ, on limiterait ces oublis et on rendrait l’expérience utilisateur plus évidente. Il s’agit donc d’une fonctionnalité essentielle pour notre partie prenante pour limiter les oublies de ses étudiants.
 
 *Avant nous*
+
 Actuellement, il faut d’abord créer une glose puis la diviser en passages. L’expérience est donc longue, et la fonctionnalité n’est pas mise en avant. Elle n’est ni intuitive ni facile à trouver pour un utilisateur novice sur le site.
 
 https://github.com/user-attachments/assets/5c4a0d16-83d8-4b6a-b58e-d27a6bb84107 
 
 
 *Après nous*
-Ainsi, nous proposons de permettre à l’utilisateur de diviser son texte en passages dès la création de la glose, en cochant simplement une case clairement mise en avant. Cela permettrait d’éviter les oublis et de simplifier le processus de création.
+
+Nous proposons de permettre à l’utilisateur de diviser son texte en passages dès la création de la glose, en cochant simplement une case clairement mise en avant. Cela permettrait d’éviter les oublis et de simplifier le processus de création.
 
 https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
+
 *Avant nous*
 
 
 *Après nous*
+
 https://github.com/user-attachments/assets/afc4040c-8840-4f2b-bbf1-7f371875c7a9
 
 ### Metadata should be editable in a form rather than in a free text field (improvement-375)
@@ -265,6 +269,7 @@ https://github.com/user-attachments/assets/5dfa6a0f-7b63-4551-b251-96435102effd
 Nous avons commencé à traiter ce ticket en amont du rendez-vous avec la partie prenante. Il s’agit d’un point essentiel pour garantir une véritable liberté d’édition pour tous les utilisateurs. En effet, lever cette contrainte améliore directement la qualité de l’expérience de saisie et permet une utilisation plus naturelle et conforme aux usages réels d’écriture.
 
 *Avant nous*
+
 Lorsque l’utilisateur essayait d’utiliser le caractère deux-points (“:”) dans les champs `dc_title` ou `dc_isPartOf`, cela ne fonctionnait pas correctement.
 Dans ce cas , le titre était ignoré ou écrasé, le système revenait à la dernière valeur correctement enregistrée et l’utilisateur avait l’impression que sa modification n’était pas prise en compte.
 Ce comportement limitait la liberté de saisie et pouvait créer de la confusion, notamment lors de la création de titres structurés (ex : chapitres, sous-parties, ouvrages académiques).
@@ -273,6 +278,7 @@ https://github.com/user-attachments/assets/64804e1a-a1f1-497e-bfd9-6fc5ac58b91b
 
 
 *Après nous*
+
 Nous avons corrigé ce comportement afin de permettre l’utilisation du caractère “:” dans les champs `dc_title` et `dc_isPartOf`.
 Désormais, les titres sont correctement enregistrés même avec des deux-points et l’expérience utilisateur est plus fluide et cohérente avec les usages éditoriaux réels.
 Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
@@ -290,11 +296,13 @@ Ces deux comportements correspondent en fait à deux tickets distincts (#250 et 
 Ce ticket porte sur la visualisation en temps réel : savoir qui est en train d'éditer quel passage à l'instant T, pour ne plus écrire en parallèle sans le savoir.
 
 *Avant nous*
+
 Aujourd'hui, l'expérience est silencieuse : rien n'indique qu'un collègue est en train d'éditer une glose à l'instant T. Deux utilisateurs peuvent ouvrir le même bloc au même moment sans s'en rendre compte, écrire chacun de leur côté, et le dernier à valider écrase le travail de l'autre sans avertissement.
 
 https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
 
 *Après nous*
+
 Dès qu'un utilisateur ouvre un bloc en édition, une icône en forme de crayon apparaît automatiquement à côté de ce bloc. Pour mieux distinguer les états, on a choisi deux couleurs : un crayon vert s'affiche sur votre propre bloc quand vous êtes en train d'éditer, ce qui confirme que votre activité est bien signalée aux autres ; et un crayon orange s'affiche chez les autres utilisateurs connectés au même document, indiquant qu'un collègue est en cours d'édition. Au survol du crayon orange, un tooltip précise qui édite et quel passage, par exemple « Alice is currently editing passage 1 ». Tant que cette édition est en cours, le bloc est verrouillé pour les autres : un clic dessus reste sans effet et un tooltip indique « Locked by Alice », ce qui les empêche d'ouvrir le même passage en parallèle. Dès que l'utilisateur d'origine valide ou quitte la page, l'icône disparaît et le verrou est levé.
 
 (vidéo démo)
@@ -304,9 +312,11 @@ Dès qu'un utilisateur ouvre un bloc en édition, une icône en forme de crayon 
 Ce ticket porte sur la visualisation des changements passés : savoir quelles gloses ont été récemment mises à jour par d'autres, pour ne pas travailler sur une version dépassée.
 
 *Avant nous*
+
 Pour avoir une idée de l'activité passée sur un document, il fallait rafraîchir la page manuellement, ou constater après coup qu'un contenu avait été modifié sans avoir été prévenue. Aucune visibilité sur les contributions des autres au fil de la session.
 
 *Après nous*
+
 Dès qu'un utilisateur valide une modification, le nouveau contenu apparaît automatiquement chez tous les autres utilisateurs connectés au même document, sans qu'ils aient besoin de recharger la page. On peut ainsi suivre l'évolution d'une glose en direct au fil des contributions du collectif, grâce à un mécanisme d'écoute permanent des modifications côté serveur.
 
 (vidéo démo)
@@ -314,6 +324,7 @@ Dès qu'un utilisateur valide une modification, le nouveau contenu apparaît aut
 **375?**
 
 *Après nous*
+
 (à modifier) Nous avons corrigé ce comportement afin de permettre l’utilisation du caractère “:” dans les champs `dc_title` et `dc_isPartOf`.
 Désormais, les titres sont correctement enregistrés même avec des deux-points et l’expérience utilisateur est plus fluide et cohérente avec les usages éditoriaux réels.
 Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
