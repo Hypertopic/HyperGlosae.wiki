@@ -140,6 +140,9 @@ https://github.com/user-attachments/assets/2506e829-487a-4426-8440-dd96e4be2c11
 
 13. `comment_fragment`
 
+https://github.com/user-attachments/assets/3822ad06-e963-4a03-a70f-1b13a5613e0a
+
+
   > [!IMPORTANT] 
   > `Difficulté dans le parcours`
   > Le bouton pour commenter un fragment n'a pas une assez grande zone d'activation, il est donc compliqué d'appuyer dessus. La fonctionnalité de commentaire est peut être un peu trop dur à accéder puisqu'il faut de nombreuses étapes. Le formatage du commentaire est inconsistant. En ajoutant des sauts de lignes à différents endroits et des crochet n'importe ou, tout peux devenir des commentaires.
