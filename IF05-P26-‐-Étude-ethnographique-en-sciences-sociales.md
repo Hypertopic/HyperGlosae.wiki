@@ -281,28 +281,37 @@ https://github.com/user-attachments/assets/c9387181-09ec-4b20-9e3e-57b805f1b214
 
 
 ## Concurrent editors of the same document should be aware of each other's edits (fix-250 et fix-251)
+
 Cette fonctionnalité rend visible l'activité collective sur un document, ce qui change profondément l'expérience d'écriture collaborative. Pour notre partie prenante, ethnologue qui travaille à plusieurs sur un même corpus, c'est une dimension essentielle : interpréter un texte se fait rarement seul, et pouvoir constater qu'un collègue est en train de réfléchir sur un passage précis, savoir quelles gloses ont été récemment enrichies, ou simplement réaliser qu'on est plusieurs à travailler en même temps, change la manière dont on participe à un document. On prend conscience du travail des autres en direct, on suit l'évolution d'une glose au fil des contributions, et on évite mécaniquement les écrasements involontaires. C'est ce qui permet à HyperGlosae de devenir un espace de travail réellement partagé plutôt qu'un simple outil d'annotation individuel.
 Ces deux comportements correspondent en fait à deux tickets distincts (#250 et #251), séparés à partir d'un ticket plus large sur la visualisation de l'édition simultanée. Bien qu'ils restent indépendants côté scénarios et tests, on a constaté en cours de développement qu'ils reposaient sur le même socle technique. On les a donc implémentés conjointement, ce qui a permis de couvrir les deux besoins avec une base de code mutualisée.
 
 ### Concurrent editors of the same document should be aware of which blocks are being edited (fix-251)
+
 Ce ticket porte sur la visualisation en temps réel : savoir qui est en train d'éditer quel passage à l'instant T, pour ne plus écrire en parallèle sans le savoir.
-Avant nous
+
+*Avant nous*
 Aujourd'hui, l'expérience est silencieuse : rien n'indique qu'un collègue est en train d'éditer une glose à l'instant T. Deux utilisateurs peuvent ouvrir le même bloc au même moment sans s'en rendre compte, écrire chacun de leur côté, et le dernier à valider écrase le travail de l'autre sans avertissement.
+
 https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
-Après nous
+
+*Après nous*
 Dès qu'un utilisateur ouvre un bloc en édition, une icône en forme de crayon apparaît automatiquement à côté de ce bloc. Pour mieux distinguer les états, on a choisi deux couleurs : un crayon vert s'affiche sur votre propre bloc quand vous êtes en train d'éditer, ce qui confirme que votre activité est bien signalée aux autres ; et un crayon orange s'affiche chez les autres utilisateurs connectés au même document, indiquant qu'un collègue est en cours d'édition. Au survol du crayon orange, un tooltip précise qui édite et quel passage, par exemple « Alice is currently editing passage 1 ». Tant que cette édition est en cours, le bloc est verrouillé pour les autres : un clic dessus reste sans effet et un tooltip indique « Locked by Alice », ce qui les empêche d'ouvrir le même passage en parallèle. Dès que l'utilisateur d'origine valide ou quitte la page, l'icône disparaît et le verrou est levé.
+
 (vidéo démo)
 
 ### Concurrent editors of the same document should be aware of which blocks have been edited (fix-250)
+
 Ce ticket porte sur la visualisation des changements passés : savoir quelles gloses ont été récemment mises à jour par d'autres, pour ne pas travailler sur une version dépassée.
-Avant nous
+
+*Avant nous*
 Pour avoir une idée de l'activité passée sur un document, il fallait rafraîchir la page manuellement, ou constater après coup qu'un contenu avait été modifié sans avoir été prévenue. Aucune visibilité sur les contributions des autres au fil de la session.
 
-Après nous
+*Après nous*
 Dès qu'un utilisateur valide une modification, le nouveau contenu apparaît automatiquement chez tous les autres utilisateurs connectés au même document, sans qu'ils aient besoin de recharger la page. On peut ainsi suivre l'évolution d'une glose en direct au fil des contributions du collectif, grâce à un mécanisme d'écoute permanent des modifications côté serveur.
+
 (vidéo démo)
 
-
+**375?**
 
 *Après nous*
 (à modifier) Nous avons corrigé ce comportement afin de permettre l’utilisation du caractère “:” dans les champs `dc_title` et `dc_isPartOf`.
