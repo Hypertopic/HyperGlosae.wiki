@@ -333,31 +333,28 @@ Cette évolution rend la saisie plus libre et supprime une contrainte technique 
 
 ## Rétrospective
 
-
-En analysant le graphique:
-
 <img width="1083" height="713" alt="Capture d’écran 2026-06-09 191041" src="https://github.com/user-attachments/assets/b59c17c1-a0fa-4fd5-8545-b23f3de72b16" />
 
 
-Les deux premières issues traitées sont de “Good First Issues” : autrement dit, elles sont faciles à aborder pour des débutants. Lors du traitement de ces deux premières issues, le travail était découpé en deux groupes de trois.
-Pour les issues suivantes, à savoir fix-312, improv-250, improv-251 ainsi qu’improv-357, nous avons cette fois-ci travaillé en trois groupes de deux.
+En analysant le graphique du *time to market* ci-dessus, on observe que les premières issues ont été livrées plus rapidement que les suivantes. Cela s’explique notamment par leur nature : les deux premières issues traitées étaient des *Good First Issues*, donc des tickets plus simples à aborder pour des contributeurs débutants sur le projet. Pour ces premières tâches, nous étions organisés en deux groupes de trois personnes.
 
-L’un des premiers soucis que nous avons rencontré repose essentiellement sur la division du travail. En effet, nous avons découpé la création des tickets pour les différents groupes. Sans vision technique globale sur les tickets que nous allions développer en premier, nous avons difficilement anticipé que les tickets improv-250 ainsi qu’improv-251 reposaient sur la même base technique. Ainsi, l’équipe en charge du développement d’improv-250 a finalement également pris en charge improv-251 car il était en permanence nécessaire de s’attendre les uns, les autres.
+Pour les issues suivantes, notamment `fix-312`, `improv-250`, `improv-251` et `improv-357`, nous avons travaillé en trois groupes de deux. Cette organisation permettait en théorie de mieux répartir le travail, mais elle a aussi montré certaines limites. En particulier, nous n’avions pas suffisamment anticipé que les tickets `improv-250` et `improv-251` reposaient sur une base technique très proche.
 
-Afin de résoudre ce problème, on pourrait prévoir à l’avenir profiter du stand up meeting pour ne pas seulement parler de nos avancées et de nos problèmes mais bel et bien essayer de se ramener à une vision plus globale du projet.
+Ainsi, l’équipe chargée de `improv-250` a finalement aussi pris en charge une partie importante de `improv-251`, car les deux améliorations concernaient la synchronisation des modifications entre utilisateurs. Cette dépendance technique a rendu le travail en parallèle plus difficile : certains groupes devaient attendre les avancées ou les décisions des autres avant de pouvoir continuer.
 
-Après avoir essayé de résoudre ce souci en améliorant la communication sur les détails techniques, une nouvelle frustration nous surprend et gâche la fête.
+Un autre point de difficulté a concerné le choix technique initial. Au départ, nous étions partis sur une solution en *long polling*. Cette approche fonctionnait partiellement, mais elle entraînait une certaine surcharge réseau et posait aussi des problèmes lors des tests. En effet, certains tests étaient instables : ils pouvaient passer plusieurs fois de suite, puis échouer sans modification claire du code.
 
-Nous avions découpé les tickets en étapes 
+Pour résoudre ce problème, nous avons finalement choisi une solution plus moderne, basée sur une connexion persistante avec **EventSource**, proche dans l’idée d’un fonctionnement en temps réel de type WebSocket. Cette solution est documentée officiellement par CouchDB dans la documentation du flux `_changes` : [documentation CouchDB sur EventSource](https://docs.couchdb.org/en/stable/api/database/changes.html#event-source).
 
-Les tickets 250 et 251 étant similaires, l’implémentation a été faite avant les tests, de sorte à donner une idée du résultat, notamment pour savoir si le “long polling” est implémentable pour les deux tickets.
-Cependant, après avoir fait les tests des deux tickets, ce code s’est révélé non conforme, et a nécessité une refonte. A l’avenir, il faudra bien garder en tête que les tests sont à faire en priorité par rapport à l’implémentation, car ils permettent une implémentation plus guidée et conforme à notre scénario.
+Avec du recul, plusieurs points auraient pu être améliorés.
 
-penser à mieux découpe
+1. Nous aurions dû prendre davantage de temps pour identifier les dépendances techniques entre les tickets avant de les répartir entre les groupes. Le *stand-up meeting* pourrait être utilisé non seulement pour faire le point sur l’avancement de chacun, mais aussi pour garder une vision globale du projet et des liens entre les différentes améliorations.
 
+2. Nous aurions dû écrire les tests plus tôt. Pour les tickets `improv-250` et `improv-251`, nous avons d’abord cherché à valider rapidement une solution technique avant de stabiliser les tests. Or, une fois les tests rédigés, nous avons constaté que la première approche n’était pas suffisamment fiable. À l’avenir, rédiger les tests plus tôt permettrait de mieux guider l’implémentation et d’éviter de partir trop longtemps dans une mauvaise direction.
 
+3. Nous aurions dû découper plus finement les tickets complexes. Plutôt que de traiter directement une amélioration globale liée à la synchronisation, il aurait été préférable de créer plusieurs étapes plus petites : détecter un changement, afficher une notification simple, puis gérer les comportements plus avancés. Ce découpage aurait facilité la répartition du travail, les tests et la validation progressive des fonctionnalités.
 
-différentes améliorations, identifiez ce que feriez différemment si c'était à refaire (problèmes d'organisation et solutions possibles). Ce sont autant de points d'attention pour vos futurs projets.
+En résumé, les principales difficultés rencontrées ne viennent pas seulement du code, mais surtout de l’organisation autour des tickets complexes. Pour de futurs projets, nous retiendrons l’importance d’un meilleur cadrage technique initial, d’une écriture plus précoce des tests et d’un découpage plus progressif des améliorations.
 
 
 
