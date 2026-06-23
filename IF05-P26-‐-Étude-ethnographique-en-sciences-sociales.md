@@ -338,8 +338,6 @@ Une fois l'édition terminée, l'icône disparaît automatiquement et le passage
 https://github.com/user-attachments/assets/578408eb-5317-4843-a489-4bd8d3f123fa
 
 
-https://github.com/user-attachments/assets/578408eb-5317-4843-a489-4bd8d3f123fa
-
 
 ### Concurrent editors of the same document should be aware of which blocks have been edited (fix-250)
 
@@ -349,7 +347,8 @@ Ce ticket est lié au précédent, mais il concerne cette fois la mise à jour d
 
 Pour avoir une idée de l'activité passée sur un document, il fallait rafraîchir la page manuellement, ou constater après coup qu'un contenu avait été modifié sans avoir été prévenue. Aucune visibilité sur les contributions des autres au fil de la session.
 
-**cf vidéo d'explication disponible ci-dessus https://github.com/Hypertopic/HyperGlosae/wiki/IF05-P26-%E2%80%90-%C3%89tude-ethnographique-en-sciences-sociales#concurrent-editors-of-the-same-document-should-be-aware-of-which-blocks-are-being-edited-fix-251**
+[cf vidéo de présentation disponible ci-dessus](https://github.com/Hypertopic/HyperGlosae/wiki/IF05-P26-%E2%80%90-%C3%89tude-ethnographique-en-sciences-sociales#concurrent-editors-of-the-same-document-should-be-aware-of-which-blocks-are-being-edited-fix-251
+)
 
 *Après nous*
 
