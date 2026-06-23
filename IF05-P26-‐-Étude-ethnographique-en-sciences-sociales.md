@@ -243,14 +243,10 @@ https://github.com/user-attachments/assets/5c4a0d16-83d8-4b6a-b58e-d27a6bb84107
 
 Nous proposons de permettre à l’utilisateur de diviser son texte en passages dès la création de la glose, en cochant simplement une case clairement mise en avant. Cela permettrait d’éviter les oublis et de simplifier le processus de création.
 
-https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
 
-*Avant nous*
+https://github.com/user-attachments/assets/208f9a3f-bf01-4027-8650-e683270ad2c3
 
 
-*Après nous*
-
-https://github.com/user-attachments/assets/afc4040c-8840-4f2b-bbf1-7f371875c7a9
 
 ### Metadata should be editable in a form rather than in a free text field (improvement-375)
 
