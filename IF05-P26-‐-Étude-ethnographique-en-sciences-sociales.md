@@ -250,14 +250,37 @@ https://github.com/user-attachments/assets/208f9a3f-bf01-4027-8650-e683270ad2c3
 
 ### Metadata should be editable in a form rather than in a free text field (improvement-375)
 
+Ce ticket concerne l'édition des métadonnées d'un document. L'objectif était de remplacer l'édition manuelle au format texte par un formulaire plus clair, plus guidé et plus adapté à un usage non technique.
+
 
 *Avant nous*
+
+Avant cette amélioration, les métadonnées étaient éditées directement dans un champ de texte libre au format YAML. L'utilisateur devait donc modifier lui-même des lignes comme :
+
+```
+dc_creator: …
+dc_title: …
+dc_issued: 2026-06-23T15:16:40.152Z
+dc_isPartOf: null
+dc_license: null
+dc_translator: null
+dc_language: null
+dc_publisher: null
+dc_spatial: null
+````
 
 
 https://github.com/user-attachments/assets/35f86674-62c6-4ace-8ba4-1799fb883f33
 
+Cette interface était peu intuitive pour un utilisateur non technique. Elle demandait de comprendre la structure des métadonnées et pouvait facilement provoquer des erreurs de saisie, notamment en cas de mauvaise indentation, de champ mal renseigné ou de caractère interprété par le format YAML.
+
 *Après nous*
 
+Nous avons remplacé cette édition en texte libre par un formulaire dédié. Chaque métadonnée est désormais présentée dans un champ identifiable, ce qui rend la modification plus simple et plus lisible pour l'utilisateur.
+
+L'utilisateur n'a donc plus besoin de manipuler directement la structure YAML : il peut renseigner les informations du document comme dans un formulaire classique. Cette évolution limite les erreurs de saisie, rend l'interface plus accessible et correspond davantage aux usages attendus pour l'édition de métadonnées.
+
+Nous avons également corrigé le comportement lié à l'utilisation du caractère `:` dans certains champs, notamment `dc_title` et `dc_isPartOf`. Désormais, les titres ou références contenant des deux-points sont correctement enregistrés, ce qui rend la saisie plus libre et plus cohérente avec les usages éditoriaux réels.
 
 https://github.com/user-attachments/assets/5dfa6a0f-7b63-4551-b251-96435102effd
 
@@ -291,44 +314,56 @@ Ces deux comportements correspondent en fait à deux tickets distincts (#250 et 
 
 ### Concurrent editors of the same document should be aware of which blocks are being edited (fix-251)
 
-Ce ticket porte sur la visualisation en temps réel : savoir qui est en train d'éditer quel passage à l'instant T, pour ne plus écrire en parallèle sans le savoir.
+Ce ticket porte sur la visualisation de l'édition en cours : lorsqu'un document est partagé, les utilisateurs doivent pouvoir savoir si un autre collaborateur est déjà en train de modifier un passage.
 
 *Avant nous*
 
-Aujourd'hui, l'expérience est silencieuse : rien n'indique qu'un collègue est en train d'éditer une glose à l'instant T. Deux utilisateurs peuvent ouvrir le même bloc au même moment sans s'en rendre compte, écrire chacun de leur côté, et le dernier à valider écrase le travail de l'autre sans avertissement.
+Avant cette amélioration, l'expérience était silencieuse : rien n'indiquait qu'un collègue était en train d'éditer une glose à l'instant T. Deux utilisateurs pouvaient donc ouvrir le même bloc en même temps sans s'en rendre compte, écrire chacun de leur côté, puis risquer d'écraser le travail de l'autre au moment de la validation.
 
 https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
 
 *Après nous*
 
-Dès qu'un utilisateur ouvre un bloc en édition, une icône en forme de crayon apparaît automatiquement à côté de ce bloc. Pour mieux distinguer les états, on a choisi deux couleurs : un crayon vert s'affiche sur votre propre bloc quand vous êtes en train d'éditer, ce qui confirme que votre activité est bien signalée aux autres ; et un crayon orange s'affiche chez les autres utilisateurs connectés au même document, indiquant qu'un collègue est en cours d'édition. Au survol du crayon orange, un tooltip précise qui édite et quel passage, par exemple « Alice is currently editing passage 1 ». Tant que cette édition est en cours, le bloc est verrouillé pour les autres : un clic dessus reste sans effet et un tooltip indique « Locked by Alice », ce qui les empêche d'ouvrir le même passage en parallèle. Dès que l'utilisateur d'origine valide ou quitte la page, l'icône disparaît et le verrou est levé.
+Lorsqu'un utilisateur ouvre un passage en édition dans un document partagé, les autres collaborateurs présents sur la page — ou arrivant ensuite sur cette même page — sont immédiatement avertis grâce à l'apparition d'une icône en forme de crayon à côté du passage concerné.
 
-(vidéo démo)
+Pour rendre l'information plus claire une icone  apparaît chez les autres collaborateurs pour signaler qu'un passage est actuellement modifié par quelqu'un d'autre.
+
+En survolant l'icone, un message indique précisément qui est en train d'éditer le passage, par exemple : `Alice is currently editing passage 1`.
+
+Tant que cette édition est en cours, le passage est **verrouillé** pour les autres utilisateurs : ils ne peuvent pas l'ouvrir en parallèle, et un message indique par exemple : `Locked by Alice`. Cela évite que deux personnes modifient simultanément le même contenu sans s'en rendre compte.
+
+Une fois l'édition terminée, l'icône disparaît automatiquement et le passage redevient disponible pour les autres collaborateurs.
+
+
+https://github.com/user-attachments/assets/578408eb-5317-4843-a489-4bd8d3f123fa
+
+
+https://github.com/user-attachments/assets/578408eb-5317-4843-a489-4bd8d3f123fa
+
 
 ### Concurrent editors of the same document should be aware of which blocks have been edited (fix-250)
 
-Ce ticket porte sur la visualisation des changements passés : savoir quelles gloses ont été récemment mises à jour par d'autres, pour ne pas travailler sur une version dépassée.
+Ce ticket est lié au précédent, mais il concerne cette fois la mise à jour du contenu après une modification : lorsqu'un utilisateur valide un changement, les autres collaborateurs doivent voir le nouveau contenu sans avoir besoin de rafraîchir manuellement la page.
 
 *Avant nous*
 
 Pour avoir une idée de l'activité passée sur un document, il fallait rafraîchir la page manuellement, ou constater après coup qu'un contenu avait été modifié sans avoir été prévenue. Aucune visibilité sur les contributions des autres au fil de la session.
 
-*Après nous*
-
-Dès qu'un utilisateur valide une modification, le nouveau contenu apparaît automatiquement chez tous les autres utilisateurs connectés au même document, sans qu'ils aient besoin de recharger la page. On peut ainsi suivre l'évolution d'une glose en direct au fil des contributions du collectif, grâce à un mécanisme d'écoute permanent des modifications côté serveur.
-
-(vidéo démo)
-
-**375?**
+**cf vidéo d'explication disponible ci-dessus https://github.com/Hypertopic/HyperGlosae/wiki/IF05-P26-%E2%80%90-%C3%89tude-ethnographique-en-sciences-sociales#concurrent-editors-of-the-same-document-should-be-aware-of-which-blocks-are-being-edited-fix-251**
 
 *Après nous*
 
-(à modifier) Nous avons corrigé ce comportement afin de permettre l’utilisation du caractère “:” dans les champs `dc_title` et `dc_isPartOf`.
-Désormais, les titres sont correctement enregistrés même avec des deux-points et l’expérience utilisateur est plus fluide et cohérente avec les usages éditoriaux réels.
-Cette évolution rend la saisie plus libre et supprime une contrainte technique inutile.
+Désormais, lorsqu'un utilisateur termine l'édition d'un passage et valide sa modification, le contenu est automatiquement mis à jour chez les autres collaborateurs connectés au même document.
 
-*(vidéo démo)*
+Concrètement, à la fin de l'édition 
+1. l'icône disparaît
+2. le verrou est levé
+3. le nouveau contenu du passage apparaît directement chez les autres utilisateurs
+4. aucun rafraîchissement manuel de la page n'est nécessaire.
 
+Les tickets `fix-250` et `fix-251` sont donc complémentaires : le premier permet d'être informé qu'un passage est en cours d'édition, tandis que le second permet de voir automatiquement le résultat une fois la modification validée.
+
+La vidéo ci-dessus illustre les deux comportements, car les deux tickets sont liés dans le même scénario d'usage : édition collaborative d'un même document.
 
 
 ## Rétrospective
