@@ -335,7 +335,9 @@ Tant que cette édition est en cours, le passage est **verrouillé** pour les au
 Une fois l'édition terminée, l'icône disparaît automatiquement et le passage redevient disponible pour les autres collaborateurs.
 
 
-https://github.com/user-attachments/assets/578408eb-5317-4843-a489-4bd8d3f123fa
+
+https://github.com/user-attachments/assets/402fac79-86af-4af4-b0cf-5a334616407a
+
 
 
 
