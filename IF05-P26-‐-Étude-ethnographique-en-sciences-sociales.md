@@ -342,8 +342,7 @@ Ce ticket est lié au précédent, mais il concerne cette fois la mise à jour d
 
 Pour avoir une idée de l'activité passée sur un document, il fallait rafraîchir la page manuellement, ou constater après coup qu'un contenu avait été modifié sans avoir été prévenue. Aucune visibilité sur les contributions des autres au fil de la session.
 
-[cf vidéo de présentation disponible ci-dessus](https://github.com/Hypertopic/HyperGlosae/wiki/IF05-P26-%E2%80%90-%C3%89tude-ethnographique-en-sciences-sociales#concurrent-editors-of-the-same-document-should-be-aware-of-which-blocks-are-being-edited-fix-251
-)
+cf vidéo du 251 
 
 *Après nous*
 
@@ -355,13 +354,9 @@ Concrètement, à la fin de l'édition
 3. le nouveau contenu du passage apparaît directement chez les autres utilisateurs
 4. aucun rafraîchissement manuel de la page n'est nécessaire.
 
-[cf vidéo de présentation disponible ci-dessus](https://github.com/Hypertopic/HyperGlosae/wiki/IF05-P26-%E2%80%90-%C3%89tude-ethnographique-en-sciences-sociales#concurrent-editors-of-the-same-document-should-be-aware-of-which-blocks-are-being-edited-fix-251
-)
-
+cf vidéo du 251
 
 Les tickets `fix-250` et `fix-251` sont donc complémentaires : le premier permet d'être informé qu'un passage est en cours d'édition, tandis que le second permet de voir automatiquement le résultat une fois la modification validée.
-
-La vidéo ci-dessus illustre les deux comportements, car les deux tickets sont liés dans le même scénario d'usage : édition collaborative d'un même document.
 
 
 ## Rétrospective
