@@ -355,6 +355,10 @@ Concrètement, à la fin de l'édition
 3. le nouveau contenu du passage apparaît directement chez les autres utilisateurs
 4. aucun rafraîchissement manuel de la page n'est nécessaire.
 
+[cf vidéo de présentation disponible ci-dessus](https://github.com/Hypertopic/HyperGlosae/wiki/IF05-P26-%E2%80%90-%C3%89tude-ethnographique-en-sciences-sociales#concurrent-editors-of-the-same-document-should-be-aware-of-which-blocks-are-being-edited-fix-251
+)
+
+
 Les tickets `fix-250` et `fix-251` sont donc complémentaires : le premier permet d'être informé qu'un passage est en cours d'édition, tandis que le second permet de voir automatiquement le résultat une fois la modification validée.
 
 La vidéo ci-dessus illustre les deux comportements, car les deux tickets sont liés dans le même scénario d'usage : édition collaborative d'un même document.
