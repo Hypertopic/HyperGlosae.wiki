@@ -314,7 +314,7 @@ Ces deux comportements correspondent en fait à deux tickets distincts (#250 et 
 
 ### Concurrent editors of the same document should be aware of which blocks are being edited (fix-251)
 
-Ce ticket porte sur la visualisation de l'édition en cours : lorsqu'un document est partagé, les utilisateurs doivent pouvoir savoir si un autre collaborateur est déjà en train de modifier un passage.
+Ce ticket porte sur la visualisation de l'édition en cours : lorsqu'un document est partagé, les utilisateurs doivent pouvoir savoir si un autre collaborateur est déjà en train de modifier un passage, quel passage est concerné et par qui il est modifié.
 
 *Avant nous*
 
@@ -324,15 +324,8 @@ https://github.com/user-attachments/assets/8443cfcf-0460-4c85-8568-c3c444262456
 
 *Après nous*
 
-Lorsqu'un utilisateur ouvre un passage en édition dans un document partagé, les autres collaborateurs présents sur la page — ou arrivant ensuite sur cette même page — sont immédiatement avertis grâce à l'apparition d'une icône en forme de crayon à côté du passage concerné.
 
-Pour rendre l'information plus claire une icone  apparaît chez les autres collaborateurs pour signaler qu'un passage est actuellement modifié par quelqu'un d'autre.
-
-En survolant l'icone, un message indique précisément qui est en train d'éditer le passage, par exemple : `Alice is currently editing passage 1`.
-
-Tant que cette édition est en cours, le passage est **verrouillé** pour les autres utilisateurs : ils ne peuvent pas l'ouvrir en parallèle, et un message indique par exemple : `Locked by Alice`. Cela évite que deux personnes modifient simultanément le même contenu sans s'en rendre compte.
-
-Une fois l'édition terminée, l'icône disparaît automatiquement et le passage redevient disponible pour les autres collaborateurs.
+Dès qu'un utilisateur ouvre un bloc en édition, une icône en forme de crayon apparaît automatiquement à côté de ce bloc. Pour mieux distinguer les états, on a choisi deux couleurs : un crayon vert s'affiche sur votre propre bloc quand vous êtes en train d'éditer, ce qui confirme que votre activité est bien signalée aux autres ; et un crayon orange s'affiche chez les autres utilisateurs connectés au même document, indiquant qu'un collègue est en cours d'édition. Au survol du crayon orange, un tooltip précise qui édite et quel passage, par exemple « Alice is currently editing passage 1 ». Tant que cette édition est en cours, le bloc est verrouillé pour les autres : un clic dessus reste sans effet et un tooltip indique « Locked by Alice », ce qui les empêche d'ouvrir le même passage en parallèle. Dès que l'utilisateur d'origine valide ou quitte la page, l'icône disparaît et le verrou est levé.
 
 
 
@@ -354,7 +347,7 @@ Pour avoir une idée de l'activité passée sur un document, il fallait rafraîc
 
 *Après nous*
 
-Désormais, lorsqu'un utilisateur termine l'édition d'un passage et valide sa modification, le contenu est automatiquement mis à jour chez les autres collaborateurs connectés au même document.
+Désormais, lorsqu'un utilisateur termine l'édition d'un passage et quitte le bloc, le contenu est automatiquement mis à jour chez les autres collaborateurs connectés au même document sans qu'ils aient besoin de raffraichir quoi que ce soit.
 
 Concrètement, à la fin de l'édition 
 1. l'icône disparaît
