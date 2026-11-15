@@ -4,7 +4,7 @@
 > Comme précédemment, vous pouvez réutiliser en quelques clics : 
 > - le nom du projet (`isPartOf`),
 > - les auteurs (`creator`),
-> - les droits d'édition pour votre collègue de binôme.
+> - les droits d'édition de votre binôme.
 
 https://github.com/user-attachments/assets/b5aee10c-410a-4eb6-b1d6-cd2a60c18b93
 
