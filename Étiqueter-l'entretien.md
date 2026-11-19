@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/4e6501a5-489c-4ef9-bc11-75d570c9a81e
 https://github.com/user-attachments/assets/2838e7e3-2a66-468f-9ff7-f74e2286b6b9
 
 > [!Tip]
-> Il est possible de se répartir le travail d'étiquetage : on peut suivre visuellement quel bloc est en cours de modification par quelqu'un d'autre et donc en éditer un autre.
+> Il est possible de se répartir le travail d'étiquetage : on peut suivre visuellement quel bloc est en cours de modification par quelqu'un d'autre et donc en éditer un autre pendant ce temps.
 
 > [!TIP]
 > Pour mettre fin au verrouillage d'un bloc par une personne, il suffit qu'elle enregistre une modification de ce bloc.
