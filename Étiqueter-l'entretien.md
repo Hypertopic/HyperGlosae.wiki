@@ -1,7 +1,7 @@
-### 1. Créer un document d'étiquetage
-
 > [!WARNING]
-> La transcription de l'entretien doit être préalablement découpée en passages numérotés ([rappel de l'étape précédente](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-sa-transcription-de-l'entretien-et-numéroter-ses-passages)).
+> La transcription de l'entretien doit être préalablement découpée en passages numérotés ([rappel de l'étape précédente](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-sa-transcription-de-l'entretien-et-numéroter-ses-passages#numéroter-automatiquement-les-tours-de-parole-de-lentretien)).
+
+### 1. Créer un document d'étiquetage
 
 https://github.com/user-attachments/assets/20ec530a-38bb-46e2-b933-96a53125898e
 
