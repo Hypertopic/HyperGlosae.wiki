@@ -3,14 +3,17 @@
 
 ### 1. Créer un document d'étiquetage
 
-https://github.com/user-attachments/assets/20ec530a-38bb-46e2-b933-96a53125898e
-
-
-### 2. Découper le document en passages numérotés
 > [!WARNING]
-> N'oubliez pas cette étape ! 
+> N'oubliez pas de découper également le document d'étiquetage en passages numérotés en cochant `Break into numbered passages` lors de la création du document.
 
-https://github.com/user-attachments/assets/4e6501a5-489c-4ef9-bc11-75d570c9a81e
+https://github.com/user-attachments/assets/7ff3bc63-4deb-43c8-930b-001862c9af0d
+
+> [!TIP]
+> Si vous avez oublié de découper le document en blocs numérotés au moment de la création, vous pouvez encore le faire avec l'action `Break into numbered passages` du menu contextuel du document.
+
+### 2. Nommer le document
+
+
 
 
 ### 3. Sélectionner des fragments et les étiqueter
