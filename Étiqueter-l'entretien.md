@@ -1,5 +1,5 @@
 > [!WARNING]
-> La transcription de l'entretien doit être préalablement découpée en passages numérotés ([rappel de l'étape précédente](https://private-user-images.githubusercontent.com/597307/706885849-2d211ded-8878-45ca-bd6f-f4e6e6eecd3a.mp4)).
+> La transcription de l'entretien doit être préalablement découpée en passages numérotés ([rappel de l'étape précédente](https://github.com/Hypertopic/HyperGlosae/wiki/Déposer-sa-transcription-de-l'entretien-et-numéroter-ses-passages#numéroter-automatiquement-les-tours-de-parole-de-lentretien)).
 
 ### 1. Créer un document d'étiquetage
 
