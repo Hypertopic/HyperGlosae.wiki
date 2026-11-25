@@ -4,7 +4,7 @@
 ### 1. Créer un document d'étiquetage
 
 > [!WARNING]
-> N'oubliez pas de découper également le document d'étiquetage en passages numérotés en cochant `Break into numbered passages` lors de la création du document.
+> N'oubliez pas de découper __également__ ce nouveau document : comme dans la vidéo ci-dessous, lors de la création du document, cochez `Break into numbered passages`.
 
 https://github.com/user-attachments/assets/7ff3bc63-4deb-43c8-930b-001862c9af0d
 
