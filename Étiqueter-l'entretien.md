@@ -13,8 +13,7 @@ https://github.com/user-attachments/assets/7ff3bc63-4deb-43c8-930b-001862c9af0d
 
 ### 2. Nommer le document
 
-
-
+https://github.com/user-attachments/assets/f2737a8c-99c7-4909-b97e-06784703479d
 
 ### 3. Sélectionner des fragments et les étiqueter
 https://github.com/user-attachments/assets/2838e7e3-2a66-468f-9ff7-f74e2286b6b9
