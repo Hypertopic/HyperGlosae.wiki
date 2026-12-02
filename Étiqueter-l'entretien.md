@@ -3,10 +3,10 @@
 
 ### 1. Créer un document d'étiquetage
 
-> [!WARNING]
-> N'oubliez pas de découper __également__ ce nouveau document : comme dans la vidéo ci-dessous, lors de la création du document, cochez `Break into numbered passages`.
-
 https://github.com/user-attachments/assets/7ff3bc63-4deb-43c8-930b-001862c9af0d
+
+> [!WARNING]
+> N'oubliez pas de découper __également__ ce nouveau document : comme dans la vidéo ci-dessus, lors de la création du document, cochez `Break into numbered passages`.
 
 > [!TIP]
 > Si vous avez oublié de découper le document en blocs numérotés au moment de la création, vous pouvez encore le faire avec l'action `Break into numbered passages` du menu contextuel du document.
