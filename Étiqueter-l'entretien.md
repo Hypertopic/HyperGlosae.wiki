@@ -18,6 +18,9 @@ https://github.com/user-attachments/assets/f2737a8c-99c7-4909-b97e-06784703479d
 ### 3. Sélectionner des fragments et les étiqueter
 https://github.com/user-attachments/assets/2838e7e3-2a66-468f-9ff7-f74e2286b6b9
 
+> [!Warning]
+> L'entrée de menu permettant d'étiqueter sera grisée si vous n'avez sélectionné de fragment **et** si une glose (un document à droite de l'écran) n'est pas ouvert.
+
 > [!Tip]
 > Il est possible de se répartir le travail d'étiquetage : on peut suivre visuellement quel bloc est en cours de modification par quelqu'un d'autre et donc en éditer un autre pendant ce temps.
 
