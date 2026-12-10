@@ -6,6 +6,9 @@ https://github.com/user-attachments/assets/0ad9e59d-f363-4fb9-a59e-8518c80bfcfd
 
 ### 3. Télédéposer votre diagramme
 
+> [!TIP]
+> Si vous souhaitez utiliser l'application en ligne diagrams.net pour réaliser votre diagramme, merci d'utiliser le [gabarit "UML pour l'analyse" fourni](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fbenel%2FUML4Analysis%2Fmain%2FUML%20pour%20l%27analyse.xml).
+
 > [!WARNING]
 > Le fichier doit dans être dans un format d'image reconnu par les navigateurs : PNG, SVG, JPEG ou GIF.
 
